@@ -1,6 +1,6 @@
 # Live TV manifest report
 
-Version 23 · generated 2026-11-28T08:00:05Z · 98 channels, 44 unavailable, 30 excluded
+Version 24 · generated 2026-11-29T07:39:47Z · 99 channels, 43 unavailable, 30 excluded
 
 ## Tamil
 
@@ -18,15 +18,15 @@ Version 23 · generated 2026-11-28T08:00:05Z · 98 channels, 44 unavailable, 30 
 
 **Entertainment & comedy** 65–74: 65 AFV (1080p), 66 AXN White (United States) (576i), 67 Comedy Central (United States) CA, 68 Dove Channel (1080p), 69 Dry Bar Comedy+ (720p), 70 FailArmy (720p), 71 Just for Laughs Gags (1080p), 72 Mr Bean Live Action (1080p), 73 The Bob Ross Channel (1080p), 74 The Pet Collective (720p)
 
-**Movies** 75–79: 75 AXN CEE Romania HD (576i), 76 Rakuten TV Action Movies UK (1080p), 77 Rakuten TV Comedy Movies UK (1080p), 78 Rakuten TV Drama Movies UK (1080p), 79 Rakuten TV Family Movies UK (1080p)
+**Movies** 75–80: 75 AXN Black (United States) Romania (576i), 76 AXN CEE Romania HD (576i), 77 Rakuten TV Action Movies UK (1080p), 78 Rakuten TV Comedy Movies UK (1080p), 79 Rakuten TV Drama Movies UK (1080p), 80 Rakuten TV Family Movies UK (1080p)
 
-**Cartoons & anime** 80–81: 80 Animax Asia India (1080p) [Geo-blocked], 81 Mr Bean Animated (1080p)
+**Cartoons & anime** 81–82: 81 Animax Asia India (1080p) [Geo-blocked], 82 Mr Bean Animated (1080p)
 
-**Science, nature & history** 82–94: 82 Autentic History (1080p), 83 BBC Earth US (1080p), 84 Curiosity NOW EN (1080p), 85 DocuBay TV (1080p), 86 Get.factual (720p), 87 History Hit (1080p), 88 History TV18 HD (1080p) [Geo-blocked], 89 InWonder (1080p), 90 MagellanTV Now (1080p), 91 NatureTime AU (1080p), 92 UCTV (720p) [Not 24/7], 93 WildEarth (1080p), 94 Wonder (1080p)
+**Science, nature & history** 83–95: 83 Autentic History (1080p), 84 BBC Earth US (1080p), 85 Curiosity NOW EN (1080p), 86 DocuBay TV (1080p), 87 Get.factual (720p), 88 History Hit (1080p), 89 History TV18 HD (1080p) [Geo-blocked], 90 InWonder (1080p), 91 MagellanTV Now (1080p), 92 NatureTime AU (1080p), 93 UCTV (720p) [Not 24/7], 94 WildEarth (1080p), 95 Wonder (1080p)
 
-**Sports** 95–97: 95 beIN SPORTS XTRA (1080p), 96 DD Sports HD (1080p), 97 Red Bull TV (1080p)
+**Sports** 96–98: 96 beIN SPORTS XTRA (1080p), 97 DD Sports HD (1080p), 98 Red Bull TV (1080p)
 
-**Music** 98–98: 98 MTV Biggest Pop (1080p)
+**Music** 99–99: 99 MTV Biggest Pop (1080p)
 
 ## Unavailable
 
@@ -50,14 +50,13 @@ Version 23 · generated 2026-11-28T08:00:05Z · 98 channels, 44 unavailable, 30 
 - WOW Kidz Tamil (720p) (WOWKidz.in@Tamil, Other): Unsupported stream address
 - IBC Bakthi (1080p) (IBCBakthi.uk@SD, Hindu devotional): [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'ibc.massstream.net'. (_ssl.c:10
 - MTV Global (MTVGlobal.uk, Entertainment & comedy): Requires additional request headers
-- AXN Black (United States) Czech Republic (AXNBlack.us, Movies): The read operation timed out
 - AXN Crime (AXNCrime.us, Movies): Requires additional request headers
 - HBO (United States) (720p) (HBO.us, Movies): Unsupported stream address
 - HBO Asia (720p) (HBOAsia.sg, Movies): Unsupported stream address
 - Movies Now HD (576p) (MoviesNow.in, Movies): Unsupported stream address
 - Warner TV Asia (720p) (WarnerTVAsia.us, Movies): Requires additional request headers
 - Boomerang (United States) (720p) (Boomerang.us, Cartoons & anime): Unsupported stream address
-- Cartoon Network Asia (720p) (CartoonNetworkAsia.sg, Cartoons & anime): Unsupported stream address
+- Cartoon Network Asia HD (720p) (CartoonNetworkAsia.sg, Cartoons & anime): Unsupported stream address
 - Disney XD (United States) (720p) (DisneyXD.us, Cartoons & anime): Unsupported stream address
 - Discovery History (DiscoveryHistory.uk, Science, nature & history): Unsupported stream address
 - History (United States) (720p) (History.us, Science, nature & history): Unsupported stream address

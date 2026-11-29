@@ -1,7 +1,7 @@
 {
- "version": 23,
- "content_hash": "02f243eaf078a514ef5a9d521048e1e4a24b4b11fc14ff42fbdee556748e2a15",
- "generated_at": "2026-11-28T08:00:05Z",
+ "version": 24,
+ "content_hash": "1943e633e761de49f38bffee0c3eb01cbd0223cb226cc5f6bd521783f282e5b8",
+ "generated_at": "2026-11-29T07:39:47Z",
  "service_ids": {
   "7SMusic.in@SD": 9502,
   "AFV.us": 9628,
@@ -239,8 +239,8 @@
    "available": true
   },
   "AXNBlack.us": {
-   "url": "",
-   "available": false
+   "url": "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/axyblack/usergenrxi6s93hs2.m3u8",
+   "available": true
   },
   "AXNCEE.es": {
    "url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8",
