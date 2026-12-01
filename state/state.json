@@ -1,7 +1,7 @@
 {
- "version": 24,
- "content_hash": "1943e633e761de49f38bffee0c3eb01cbd0223cb226cc5f6bd521783f282e5b8",
- "generated_at": "2026-11-29T07:39:47Z",
+ "version": 25,
+ "content_hash": "1e7ccb17112c625d7cf7ee39c963ab88e974f8be27c10b94f5c0cd67090edc13",
+ "generated_at": "2026-12-01T02:31:13Z",
  "service_ids": {
   "7SMusic.in@SD": 9502,
   "AFV.us": 9628,
@@ -650,14 +650,6 @@
    "url": "",
    "available": false
   },
-  "SonySportsTen2.in": {
-   "url": "",
-   "available": false
-  },
-  "SonyYay.in@SD": {
-   "url": "https://livetv.shamon-cable.net:8443/sony_yay/index.m3u8",
-   "available": true
-  },
   "SooriyanTV.ca@SD": {
    "url": "https://live20.bozztv.com/giatv/giatv-Infinittyott/Infinittyott/playlist.m3u8",
    "available": true
@@ -786,21 +778,13 @@
    "url": "https://lds-wonder-rakuten.amagi.tv/playlist.m3u8",
    "available": true
   },
-  "ZeeTamil.in@HD": {
-   "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:zeetamil1.smil/playlist.m3u8",
-   "available": true
-  },
-  "ZeeTamil.in@SD": {
-   "url": "",
-   "available": false
-  },
   "beINSPORTSXTRA.us": {
    "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
    "available": true
   }
  },
  "source_counts": {
-  "ta": 113,
-  "en": 59
+  "ta": 109,
+  "en": 58
  }
 }

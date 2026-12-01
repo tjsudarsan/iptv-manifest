@@ -1,37 +1,36 @@
 # Live TV manifest report
 
-Version 24 · generated 2026-11-29T07:39:47Z · 99 channels, 43 unavailable, 30 excluded
+Version 25 · generated 2026-12-01T02:31:13Z · 97 channels, 41 unavailable, 29 excluded
 
 ## Tamil
 
 **Music** 1–8: 1 Isai Aruvi (396p), 2 Raj Musix Tamil (1080p), 3 7S Music (576p), 4 Peppers TV (751p), 5 Tunes 6 (720p), 6 Ultimate TV (1080p), 7 Sana Plus (1080p), 8 Aaryaa TV (1080p)
 
-**Entertainment & comedy** 9–32: 9 Kalaignar TV (396p), 10 Sirippoli TV (576p), 11 Star Vijay UK (396p), 12 Zee Tamil HD (720p), 13 Colors Tamil HD (720p), 14 Raj TV (1080p), 15 Polimer TV (720p), 16 Kalaignar Murasu (396p), 17 DD Tamil HD (1080p), 18 Makkal TV (576i), 19 Marutam TV (1080p), 20 NH Tamil Gold (1080p), 21 NTC TV (720p), 22 Oli TV (India) (1080p), 23 Raj Digital Plus (1080p), 24 Sana TV (1080p), 25 Sooriyan TV (1080p), 26 Subin TV (1080p), 27 Suriya TV (1080p), 28 Suriyan TV (576p), 29 Thalaa TV (1080p), 30 Thanthi One (576p), 31 Vasanth TV (576p), 32 Vendhar TV (576p)
+**Entertainment & comedy** 9–31: 9 Kalaignar TV (396p), 10 Sirippoli TV (576p), 11 Star Vijay UK (396p), 12 Colors Tamil HD (720p), 13 Raj TV (1080p), 14 Polimer TV (720p), 15 Kalaignar Murasu (396p), 16 DD Tamil HD (1080p), 17 Makkal TV (576i), 18 Marutam TV (1080p), 19 NH Tamil Gold (1080p), 20 NTC TV (720p), 21 Oli TV (India) (1080p), 22 Raj Digital Plus (1080p), 23 Sana TV (1080p), 24 Sooriyan TV (1080p), 25 Subin TV (1080p), 26 Suriya TV (1080p), 27 Suriyan TV (576p), 28 Thalaa TV (1080p), 29 Thanthi One (576p), 30 Vasanth TV (576p), 31 Vendhar TV (576p)
 
-**News** 33–47: 33 Gem TV (720p), 34 Kalaignar Seithigal (576p), 35 Madhimugam TV (576p), 36 Malai Murasu TV (576p), 37 News 7 Tamil (576p), 38 News J (720p) [Not 24/7], 39 News Tamil 24x7 (1080p), 40 News18 Tamil Nadu (1080p), 41 Polimer News (576p), 42 Puthiya Thalaimurai (576p), 43 Puthiya Thalaimurai Express (720p), 44 Sathiyam TV (576p), 45 Tamil Janam (576p), 46 Thanthi TV (576p), 47 Velicham TV (576p)
+**News** 32–46: 32 Gem TV (720p), 33 Kalaignar Seithigal (576p), 34 Madhimugam TV (576p), 35 Malai Murasu TV (576p), 36 News 7 Tamil (576p), 37 News J (720p) [Not 24/7], 38 News Tamil 24x7 (1080p), 39 News18 Tamil Nadu (1080p), 40 Polimer News (576p), 41 Puthiya Thalaimurai (576p), 42 Puthiya Thalaimurai Express (720p), 43 Sathiyam TV (576p), 44 Tamil Janam (576p), 45 Thanthi TV (576p), 46 Velicham TV (576p)
 
-**Other** 48–56: 48 Chithiram (576p), 49 DD Sports HD (1080p), 50 History TV18 HD (1080p) [Geo-blocked], 51 Imai TV (576i), 52 NDTV Good Times (1080p), 53 Puthuyugam TV (576p), 54 Shakthi TV (576p), 55 Sony Yay! (1080p), 56 Tamilan TV (576p)
+**Other** 47–54: 47 Chithiram (576p), 48 DD Sports HD (1080p), 49 History TV18 HD (1080p) [Geo-blocked], 50 Imai TV (576i), 51 NDTV Good Times (1080p), 52 Puthuyugam TV (576p), 53 Shakthi TV (576p), 54 Tamilan TV (576p)
 
-**Hindu devotional** 57–64: 57 Aastha Tamil (480p), 58 Bhagyam TV (1080p), 59 OM TV (576p), 60 Sai TV (576p), 61 Sairam TV (576p), 62 Sankara TV (576p), 63 Sivan TV (1080p), 64 SVBC 2 (1080p)
+**Hindu devotional** 55–62: 55 Aastha Tamil (480p), 56 Bhagyam TV (1080p), 57 OM TV (576p), 58 Sai TV (576p), 59 Sairam TV (576p), 60 Sankara TV (576p), 61 Sivan TV (1080p), 62 SVBC 2 (1080p)
 
 ## English
 
-**Entertainment & comedy** 65–74: 65 AFV (1080p), 66 AXN White (United States) (576i), 67 Comedy Central (United States) CA, 68 Dove Channel (1080p), 69 Dry Bar Comedy+ (720p), 70 FailArmy (720p), 71 Just for Laughs Gags (1080p), 72 Mr Bean Live Action (1080p), 73 The Bob Ross Channel (1080p), 74 The Pet Collective (720p)
+**Entertainment & comedy** 63–72: 63 AFV (1080p), 64 AXN White (United States) (576i), 65 Comedy Central (United States) CA, 66 Dove Channel (1080p), 67 Dry Bar Comedy+ (720p), 68 FailArmy (720p), 69 Just for Laughs Gags (1080p), 70 Mr Bean Live Action (1080p), 71 The Bob Ross Channel (1080p), 72 The Pet Collective (720p)
 
-**Movies** 75–80: 75 AXN Black (United States) Romania (576i), 76 AXN CEE Romania HD (576i), 77 Rakuten TV Action Movies UK (1080p), 78 Rakuten TV Comedy Movies UK (1080p), 79 Rakuten TV Drama Movies UK (1080p), 80 Rakuten TV Family Movies UK (1080p)
+**Movies** 73–78: 73 AXN Black (United States) Romania (576i), 74 AXN CEE Romania HD (576i), 75 Rakuten TV Action Movies UK (1080p), 76 Rakuten TV Comedy Movies UK (1080p), 77 Rakuten TV Drama Movies UK (1080p), 78 Rakuten TV Family Movies UK (1080p)
 
-**Cartoons & anime** 81–82: 81 Animax Asia India (1080p) [Geo-blocked], 82 Mr Bean Animated (1080p)
+**Cartoons & anime** 79–80: 79 Animax Asia India (1080p) [Geo-blocked], 80 Mr Bean Animated (1080p)
 
-**Science, nature & history** 83–95: 83 Autentic History (1080p), 84 BBC Earth US (1080p), 85 Curiosity NOW EN (1080p), 86 DocuBay TV (1080p), 87 Get.factual (720p), 88 History Hit (1080p), 89 History TV18 HD (1080p) [Geo-blocked], 90 InWonder (1080p), 91 MagellanTV Now (1080p), 92 NatureTime AU (1080p), 93 UCTV (720p) [Not 24/7], 94 WildEarth (1080p), 95 Wonder (1080p)
+**Science, nature & history** 81–93: 81 Autentic History (1080p), 82 BBC Earth US (1080p), 83 Curiosity NOW EN (1080p), 84 DocuBay TV (1080p), 85 Get.factual (720p), 86 History Hit (1080p), 87 History TV18 HD (1080p) [Geo-blocked], 88 InWonder (1080p), 89 MagellanTV Now (1080p), 90 NatureTime AU (1080p), 91 UCTV (720p) [Not 24/7], 92 WildEarth (1080p), 93 Wonder (1080p)
 
-**Sports** 96–98: 96 beIN SPORTS XTRA (1080p), 97 DD Sports HD (1080p), 98 Red Bull TV (1080p)
+**Sports** 94–96: 94 beIN SPORTS XTRA (1080p), 95 DD Sports HD (1080p), 96 Red Bull TV (1080p)
 
-**Music** 99–99: 99 MTV Biggest Pop (1080p)
+**Music** 97–97: 97 MTV Biggest Pop (1080p)
 
 ## Unavailable
 
 - Vijay Takkar APAC (1080p) (VijayTakkar.in@APAC, Music): Not an HLS playlist
-- Zee Tamil (576p) [Geo-blocked] (ZeeTamil.in@SD, Entertainment & comedy): HTTP 403
 - Aathavan TV (720p) (AathavanTV.uk@SD, Entertainment & comedy): Not an HLS playlist
 - Asia TV (720p) (AsiaTV.lk@HD, Entertainment & comedy): [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)
 - DD Tamil (576p) (DDTamil.in@SD, Entertainment & comedy): Requires additional request headers
@@ -68,7 +67,6 @@ Version 24 · generated 2026-11-29T07:39:47Z · 99 channels, 43 unavailable, 30 
 - Fox Sports 1 (720p) (FoxSports1.us, Sports): Unsupported stream address
 - Fox Sports 2 (720p) (FoxSports2.us, Sports): Fails from India (TV check 2026-11-04: timeout)
 - Sky Sports F1 (720p) (SkySportsF1.uk, Sports): Requires additional request headers
-- Sony Sports Ten 2 (1080p) (SonySportsTen2.in, Sports): Unsupported stream address
 - Willow (720p) (Willow.us, Sports): Unsupported stream address
 - Willow Sports (1080p) (WillowSports.us, Sports): Fails from India (TV check 2026-11-04: HTTP 403)
 - MTV Classic CA (720p) (MTVClassic.us, Music): Encrypted stream; not checked
@@ -76,7 +74,6 @@ Version 24 · generated 2026-11-29T07:39:47Z · 99 channels, 43 unavailable, 30 
 
 ## Excluded
 
-- AMN TV (576p) (AMNTV.in@SD): Excluded: owner channel selection
 - Aaseervatham TV (576p) (AaseervathamTV.in@SD): Excluded: devotional channel outside Hindu selection
 - Angel TV America (720p) (AngelTV.in@America): Excluded: devotional channel outside Hindu selection
 - Angel TV (1080p) (AngelTV.in@India): Excluded: devotional channel outside Hindu selection
