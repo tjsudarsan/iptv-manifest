@@ -1,7 +1,7 @@
 {
- "version": 25,
- "content_hash": "1e7ccb17112c625d7cf7ee39c963ab88e974f8be27c10b94f5c0cd67090edc13",
- "generated_at": "2026-12-01T02:31:13Z",
+ "version": 26,
+ "content_hash": "f7527b4a7593e274e3a2fcb337614762ee74e04f504e14e94cf21c1fbb9535db",
+ "generated_at": "2026-12-02T02:57:52Z",
  "service_ids": {
   "7SMusic.in@SD": 9502,
   "AFV.us": 9628,
@@ -586,22 +586,6 @@
    "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8",
    "available": true
   },
-  "RakutenTVActionMovies.es": {
-   "url": "https://54045f0c40fd442c8b06df076aaf1e85.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6065/master.m3u8",
-   "available": true
-  },
-  "RakutenTVComedyMovies.es": {
-   "url": "https://9be783d652cd4b099cf63e1dc134c4a3.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6181/master.m3u8",
-   "available": true
-  },
-  "RakutenTVDramaMovies.es": {
-   "url": "https://fee09fd665814f51b939b6d106cf5f66.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6093/master.m3u8",
-   "available": true
-  },
-  "RakutenTVFamilyMovies.es": {
-   "url": "https://e3207568b726401995c25670faaf32e4.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6203/master.m3u8",
-   "available": true
-  },
   "RedBullTV.at": {
    "url": "https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8",
    "available": true
@@ -685,10 +669,6 @@
   "TamilanTV.in@SD": {
    "url": "https://mumt04.tangotv.in/m18aqlK4TAMILANTELEVISION/index.m3u8",
    "available": true
-  },
-  "TerraMaterWILD.de": {
-   "url": "",
-   "available": false
   },
   "ThalaaTV.in@HD": {
    "url": "https://streams2.sofast.tv/ptnr-khabriya/title-THALAA-TV-TAM_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c9d5c8a0-8c52-47bc-954d-e64a11314de2/manifest.m3u8",
@@ -785,6 +765,6 @@
  },
  "source_counts": {
   "ta": 109,
-  "en": 58
+  "en": 53
  }
 }

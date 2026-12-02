@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 25,
- "generated_at": "2026-12-01T02:31:13Z",
+ "version": 26,
+ "generated_at": "2026-12-02T02:57:52Z",
  "min_app_version": 19,
  "refresh_minutes": 360,
  "languages": [
@@ -821,49 +821,9 @@
    "url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8"
   },
   {
-   "id": "RakutenTVActionMovies.es",
-   "service_id": 9685,
-   "number": "75",
-   "name": "Rakuten TV Action Movies UK (1080p)",
-   "language": "en",
-   "category": "en-movies",
-   "logo": "https://i.imgur.com/Meew6eX.png",
-   "url": "https://54045f0c40fd442c8b06df076aaf1e85.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6065/master.m3u8"
-  },
-  {
-   "id": "RakutenTVComedyMovies.es",
-   "service_id": 9686,
-   "number": "76",
-   "name": "Rakuten TV Comedy Movies UK (1080p)",
-   "language": "en",
-   "category": "en-movies",
-   "logo": "https://i.imgur.com/Meew6eX.png",
-   "url": "https://9be783d652cd4b099cf63e1dc134c4a3.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6181/master.m3u8"
-  },
-  {
-   "id": "RakutenTVDramaMovies.es",
-   "service_id": 9687,
-   "number": "77",
-   "name": "Rakuten TV Drama Movies UK (1080p)",
-   "language": "en",
-   "category": "en-movies",
-   "logo": "https://i.imgur.com/Meew6eX.png",
-   "url": "https://fee09fd665814f51b939b6d106cf5f66.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6093/master.m3u8"
-  },
-  {
-   "id": "RakutenTVFamilyMovies.es",
-   "service_id": 9688,
-   "number": "78",
-   "name": "Rakuten TV Family Movies UK (1080p)",
-   "language": "en",
-   "category": "en-movies",
-   "logo": "https://i.imgur.com/Meew6eX.png",
-   "url": "https://e3207568b726401995c25670faaf32e4.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6203/master.m3u8"
-  },
-  {
    "id": "AnimaxAsia.sg",
    "service_id": 9635,
-   "number": "79",
+   "number": "75",
    "name": "Animax Asia India (1080p) [Geo-blocked]",
    "language": "en",
    "category": "en-cartoons",
@@ -873,7 +833,7 @@
   {
    "id": "MrBeanAnimated.uk",
    "service_id": 9678,
-   "number": "80",
+   "number": "76",
    "name": "Mr Bean Animated (1080p)",
    "language": "en",
    "category": "en-cartoons",
@@ -883,7 +843,7 @@
   {
    "id": "AutenticHistory.de",
    "service_id": 9636,
-   "number": "81",
+   "number": "77",
    "name": "Autentic History (1080p)",
    "language": "en",
    "category": "en-factual",
@@ -893,7 +853,7 @@
   {
    "id": "BBCEarth.uk",
    "service_id": 9637,
-   "number": "82",
+   "number": "78",
    "name": "BBC Earth US (1080p)",
    "language": "en",
    "category": "en-factual",
@@ -903,7 +863,7 @@
   {
    "id": "CuriosityNOW.de",
    "service_id": 9641,
-   "number": "83",
+   "number": "79",
    "name": "Curiosity NOW EN (1080p)",
    "language": "en",
    "category": "en-factual",
@@ -913,7 +873,7 @@
   {
    "id": "DocuBayTV.in",
    "service_id": 9652,
-   "number": "84",
+   "number": "80",
    "name": "DocuBay TV (1080p)",
    "language": "en",
    "category": "en-factual",
@@ -923,7 +883,7 @@
   {
    "id": "Getfactual.us",
    "service_id": 9661,
-   "number": "85",
+   "number": "81",
    "name": "Get.factual (720p)",
    "language": "en",
    "category": "en-factual",
@@ -933,7 +893,7 @@
   {
    "id": "HistoryHit.uk",
    "service_id": 9668,
-   "number": "86",
+   "number": "82",
    "name": "History Hit (1080p)",
    "language": "en",
    "category": "en-factual",
@@ -943,7 +903,7 @@
   {
    "id": "HistoryTV18.in",
    "service_id": 9669,
-   "number": "87",
+   "number": "83",
    "name": "History TV18 HD (1080p) [Geo-blocked]",
    "language": "en",
    "category": "en-factual",
@@ -953,7 +913,7 @@
   {
    "id": "InWonder.nl",
    "service_id": 9670,
-   "number": "88",
+   "number": "84",
    "name": "InWonder (1080p)",
    "language": "en",
    "category": "en-factual",
@@ -963,7 +923,7 @@
   {
    "id": "MagellanTVNow.us",
    "service_id": 9676,
-   "number": "89",
+   "number": "85",
    "name": "MagellanTV Now (1080p)",
    "language": "en",
    "category": "en-factual",
@@ -973,7 +933,7 @@
   {
    "id": "NatureTime.ca",
    "service_id": 9682,
-   "number": "90",
+   "number": "86",
    "name": "NatureTime AU (1080p)",
    "language": "en",
    "category": "en-factual",
@@ -983,7 +943,7 @@
   {
    "id": "UCTV.us",
    "service_id": 9706,
-   "number": "91",
+   "number": "87",
    "name": "UCTV (720p) [Not 24/7]",
    "language": "en",
    "category": "en-factual",
@@ -993,7 +953,7 @@
   {
    "id": "WildEarth.za",
    "service_id": 9709,
-   "number": "92",
+   "number": "88",
    "name": "WildEarth (1080p)",
    "language": "en",
    "category": "en-factual",
@@ -1003,7 +963,7 @@
   {
    "id": "Wonder.uk",
    "service_id": 9712,
-   "number": "93",
+   "number": "89",
    "name": "Wonder (1080p)",
    "language": "en",
    "category": "en-factual",
@@ -1013,7 +973,7 @@
   {
    "id": "beINSPORTSXTRA.us",
    "service_id": 9713,
-   "number": "94",
+   "number": "90",
    "name": "beIN SPORTS XTRA (1080p)",
    "language": "en",
    "category": "en-sports",
@@ -1023,7 +983,7 @@
   {
    "id": "DDSports.in",
    "service_id": 9642,
-   "number": "95",
+   "number": "91",
    "name": "DD Sports HD (1080p)",
    "language": "en",
    "category": "en-sports",
@@ -1033,7 +993,7 @@
   {
    "id": "RedBullTV.at",
    "service_id": 9689,
-   "number": "96",
+   "number": "92",
    "name": "Red Bull TV (1080p)",
    "language": "en",
    "category": "en-sports",
@@ -1043,7 +1003,7 @@
   {
    "id": "MTVBiggestPop.us",
    "service_id": 9672,
-   "number": "97",
+   "number": "93",
    "name": "MTV Biggest Pop (1080p)",
    "language": "en",
    "category": "en-music",
@@ -1233,12 +1193,6 @@
    "category": "en-factual"
   },
   {
-   "id": "TerraMaterWILD.de",
-   "name": "Terra Mater WILD English (1080p)",
-   "language": "en",
-   "category": "en-factual"
-  },
-  {
    "id": "TravelChannel.pl",
    "name": "Travel Channel (Poland) (576i)",
    "language": "en",
@@ -1252,7 +1206,7 @@
   },
   {
    "id": "ESPN2.us",
-   "name": "ESPN 2 (United States) HD (720p)",
+   "name": "ESPN 2 HD (720p)",
    "language": "en",
    "category": "en-sports"
   },

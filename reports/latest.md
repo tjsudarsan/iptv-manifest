@@ -1,6 +1,6 @@
 # Live TV manifest report
 
-Version 25 · generated 2026-12-01T02:31:13Z · 97 channels, 41 unavailable, 29 excluded
+Version 26 · generated 2026-12-02T02:57:52Z · 93 channels, 40 unavailable, 29 excluded
 
 ## Tamil
 
@@ -18,15 +18,15 @@ Version 25 · generated 2026-12-01T02:31:13Z · 97 channels, 41 unavailable, 29 
 
 **Entertainment & comedy** 63–72: 63 AFV (1080p), 64 AXN White (United States) (576i), 65 Comedy Central (United States) CA, 66 Dove Channel (1080p), 67 Dry Bar Comedy+ (720p), 68 FailArmy (720p), 69 Just for Laughs Gags (1080p), 70 Mr Bean Live Action (1080p), 71 The Bob Ross Channel (1080p), 72 The Pet Collective (720p)
 
-**Movies** 73–78: 73 AXN Black (United States) Romania (576i), 74 AXN CEE Romania HD (576i), 75 Rakuten TV Action Movies UK (1080p), 76 Rakuten TV Comedy Movies UK (1080p), 77 Rakuten TV Drama Movies UK (1080p), 78 Rakuten TV Family Movies UK (1080p)
+**Movies** 73–74: 73 AXN Black (United States) Romania (576i), 74 AXN CEE Romania HD (576i)
 
-**Cartoons & anime** 79–80: 79 Animax Asia India (1080p) [Geo-blocked], 80 Mr Bean Animated (1080p)
+**Cartoons & anime** 75–76: 75 Animax Asia India (1080p) [Geo-blocked], 76 Mr Bean Animated (1080p)
 
-**Science, nature & history** 81–93: 81 Autentic History (1080p), 82 BBC Earth US (1080p), 83 Curiosity NOW EN (1080p), 84 DocuBay TV (1080p), 85 Get.factual (720p), 86 History Hit (1080p), 87 History TV18 HD (1080p) [Geo-blocked], 88 InWonder (1080p), 89 MagellanTV Now (1080p), 90 NatureTime AU (1080p), 91 UCTV (720p) [Not 24/7], 92 WildEarth (1080p), 93 Wonder (1080p)
+**Science, nature & history** 77–89: 77 Autentic History (1080p), 78 BBC Earth US (1080p), 79 Curiosity NOW EN (1080p), 80 DocuBay TV (1080p), 81 Get.factual (720p), 82 History Hit (1080p), 83 History TV18 HD (1080p) [Geo-blocked], 84 InWonder (1080p), 85 MagellanTV Now (1080p), 86 NatureTime AU (1080p), 87 UCTV (720p) [Not 24/7], 88 WildEarth (1080p), 89 Wonder (1080p)
 
-**Sports** 94–96: 94 beIN SPORTS XTRA (1080p), 95 DD Sports HD (1080p), 96 Red Bull TV (1080p)
+**Sports** 90–92: 90 beIN SPORTS XTRA (1080p), 91 DD Sports HD (1080p), 92 Red Bull TV (1080p)
 
-**Music** 97–97: 97 MTV Biggest Pop (1080p)
+**Music** 93–93: 93 MTV Biggest Pop (1080p)
 
 ## Unavailable
 
@@ -60,10 +60,9 @@ Version 25 · generated 2026-12-01T02:31:13Z · 97 channels, 41 unavailable, 29 
 - Discovery History (DiscoveryHistory.uk, Science, nature & history): Unsupported stream address
 - History (United States) (720p) (History.us, Science, nature & history): Unsupported stream address
 - National Geographic (United States) (720p) (NationalGeographic.us, Science, nature & history): Unsupported stream address
-- Terra Mater WILD English (1080p) (TerraMaterWILD.de, Science, nature & history): DNS lookup failed
 - Travel Channel (Poland) (576i) (TravelChannel.pl, Science, nature & history): Unsupported stream address
 - ESPN (United States) (432p) (ESPN.us, Sports): Unsupported stream address
-- ESPN 2 (United States) HD (720p) (ESPN2.us, Sports): Unsupported stream address
+- ESPN 2 HD (720p) (ESPN2.us, Sports): Unsupported stream address
 - Fox Sports 1 (720p) (FoxSports1.us, Sports): Unsupported stream address
 - Fox Sports 2 (720p) (FoxSports2.us, Sports): Fails from India (TV check 2026-11-04: timeout)
 - Sky Sports F1 (720p) (SkySportsF1.uk, Sports): Requires additional request headers
