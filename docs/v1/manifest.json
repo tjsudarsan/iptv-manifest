@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 26,
- "generated_at": "2026-12-02T02:57:52Z",
+ "version": 27,
+ "generated_at": "2026-12-03T07:45:58Z",
  "min_app_version": 19,
  "refresh_minutes": 360,
  "languages": [
@@ -1167,18 +1167,6 @@
    "name": "Cartoon Network Asia HD (720p)",
    "language": "en",
    "category": "en-cartoons"
-  },
-  {
-   "id": "DisneyXD.us",
-   "name": "Disney XD (United States) (720p)",
-   "language": "en",
-   "category": "en-cartoons"
-  },
-  {
-   "id": "DiscoveryHistory.uk",
-   "name": "Discovery History",
-   "language": "en",
-   "category": "en-factual"
   },
   {
    "id": "History.us",
