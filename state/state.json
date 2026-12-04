@@ -1,7 +1,7 @@
 {
- "version": 27,
- "content_hash": "635ad46a79a4d9e30b6702d17159e92422f3722b9b444dc0a01969342b35d44f",
- "generated_at": "2026-12-03T07:45:58Z",
+ "version": 28,
+ "content_hash": "77b5bb072b2d4a95ef8ca7212909d8d4a88bac66f88e353fac6638306b682993",
+ "generated_at": "2026-12-04T08:01:40Z",
  "service_ids": {
   "7SMusic.in@SD": 9502,
   "AFV.us": 9628,
@@ -395,12 +395,12 @@
    "available": true
   },
   "IBCBakthi.uk@SD": {
-   "url": "",
-   "available": false
+   "url": "https://ibc.massstream.net/IBC2/index.m3u8",
+   "available": true
   },
   "IBCTamil.uk@SD": {
-   "url": "",
-   "available": false
+   "url": "https://ibc.massstream.net/IBC/index.m3u8",
+   "available": true
   },
   "ImaiTV.lk@SD": {
    "url": "https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8",
