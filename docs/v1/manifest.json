@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 28,
- "generated_at": "2026-12-04T08:01:40Z",
+ "version": 29,
+ "generated_at": "2026-12-05T07:59:32Z",
  "min_app_version": 19,
  "refresh_minutes": 360,
  "languages": [
@@ -744,7 +744,7 @@
    "id": "ComedyCentral.us",
    "service_id": 9640,
    "number": "67",
-   "name": "Comedy Central (United States) CA",
+   "name": "Comedy Central (United States) (1080p)",
    "language": "en",
    "category": "en-entertainment",
    "logo": "https://images.pluto.tv/channels/64f8a408bd341e000818fcda/colorLogoPNG.png",

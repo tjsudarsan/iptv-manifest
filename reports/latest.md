@@ -1,6 +1,6 @@
 # Live TV manifest report
 
-Version 28 · generated 2026-12-04T08:01:40Z · 95 channels, 36 unavailable, 29 excluded
+Version 29 · generated 2026-12-05T07:59:32Z · 95 channels, 36 unavailable, 29 excluded
 
 ## Tamil
 
@@ -16,7 +16,7 @@ Version 28 · generated 2026-12-04T08:01:40Z · 95 channels, 36 unavailable, 29 
 
 ## English
 
-**Entertainment & comedy** 65–74: 65 AFV (1080p), 66 AXN White (United States) (576i), 67 Comedy Central (United States) CA, 68 Dove Channel (1080p), 69 Dry Bar Comedy+ (720p), 70 FailArmy (720p), 71 Just for Laughs Gags (1080p), 72 Mr Bean Live Action (1080p), 73 The Bob Ross Channel (1080p), 74 The Pet Collective (720p)
+**Entertainment & comedy** 65–74: 65 AFV (1080p), 66 AXN White (United States) (576i), 67 Comedy Central (United States) (1080p), 68 Dove Channel (1080p), 69 Dry Bar Comedy+ (720p), 70 FailArmy (720p), 71 Just for Laughs Gags (1080p), 72 Mr Bean Live Action (1080p), 73 The Bob Ross Channel (1080p), 74 The Pet Collective (720p)
 
 **Movies** 75–76: 75 AXN Black (United States) Romania (576i), 76 AXN CEE Romania HD (576i)
 
@@ -32,7 +32,7 @@ Version 28 · generated 2026-12-04T08:01:40Z · 95 channels, 36 unavailable, 29 
 
 - Vijay Takkar APAC (1080p) (VijayTakkar.in@APAC, Music): Not an HLS playlist
 - Aathavan TV (720p) (AathavanTV.uk@SD, Entertainment & comedy): Not an HLS playlist
-- Asia TV (720p) (AsiaTV.lk@HD, Entertainment & comedy): [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)
+- Asia TV (720p) (AsiaTV.lk@HD, Entertainment & comedy): DNS lookup failed
 - DD Tamil (576p) (DDTamil.in@SD, Entertainment & comedy): Requires additional request headers
 - Monara TV (720p) [Not 24/7] (MonaraTV.lk@SD, Entertainment & comedy): [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
 - Movies Now HD (576p) (MoviesNow.in@HD, Entertainment & comedy): Unsupported stream address
