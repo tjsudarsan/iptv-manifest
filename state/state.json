@@ -1,7 +1,7 @@
 {
- "version": 29,
- "content_hash": "f1439c6dbb74e1e4acac2c54430e306b6262b6fec9ef0e5602cb02b204769a1d",
- "generated_at": "2026-12-05T07:59:32Z",
+ "version": 30,
+ "content_hash": "2987537063d53ccda09aaa0c26fbb6fab06a5ff8dbb170a08c993be19ae600de",
+ "generated_at": "2026-12-06T07:46:25Z",
  "service_ids": {
   "7SMusic.in@SD": 9502,
   "AFV.us": 9628,
@@ -94,6 +94,7 @@
   "KalaignarSeithigal.in@SD": 9542,
   "KalaignarTV.in@SD": 9543,
   "LifeTV.in@SD": 9544,
+  "ME24Tamil.in@SD": 9727,
   "MKSix.in@SD": 9545,
   "MNaduTV.in@SD": 9546,
   "MTA6Asia.uk@SD": 9547,
@@ -430,6 +431,10 @@
    "url": "https://segment.yuppcdn.net/240122/kalaignartv/playlist.m3u8",
    "available": true
   },
+  "ME24Tamil.in@SD": {
+   "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
+   "available": true
+  },
   "MTVBiggestPop.us": {
    "url": "https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8",
    "available": true
@@ -756,7 +761,7 @@
   }
  },
  "source_counts": {
-  "ta": 109,
+  "ta": 110,
   "en": 51
  }
 }

@@ -1,6 +1,6 @@
 # Live TV manifest report
 
-Version 29 · generated 2026-12-05T07:59:32Z · 95 channels, 36 unavailable, 29 excluded
+Version 30 · generated 2026-12-06T07:46:25Z · 96 channels, 36 unavailable, 29 excluded
 
 ## Tamil
 
@@ -8,30 +8,30 @@ Version 29 · generated 2026-12-05T07:59:32Z · 95 channels, 36 unavailable, 29 
 
 **Entertainment & comedy** 9–32: 9 Kalaignar TV (396p), 10 Sirippoli TV (576p), 11 Star Vijay UK (396p), 12 Colors Tamil HD (720p), 13 Raj TV (1080p), 14 Polimer TV (720p), 15 Kalaignar Murasu (396p), 16 DD Tamil HD (1080p), 17 IBC Tamil (1080p), 18 Makkal TV (576i), 19 Marutam TV (1080p), 20 NH Tamil Gold (1080p), 21 NTC TV (720p), 22 Oli TV (India) (1080p), 23 Raj Digital Plus (1080p), 24 Sana TV (1080p), 25 Sooriyan TV (1080p), 26 Subin TV (1080p), 27 Suriya TV (1080p), 28 Suriyan TV (576p), 29 Thalaa TV (1080p), 30 Thanthi One (576p), 31 Vasanth TV (576p), 32 Vendhar TV (576p)
 
-**News** 33–47: 33 Gem TV (720p), 34 Kalaignar Seithigal (576p), 35 Madhimugam TV (576p), 36 Malai Murasu TV (576p), 37 News 7 Tamil (576p), 38 News J (720p) [Not 24/7], 39 News Tamil 24x7 (1080p), 40 News18 Tamil Nadu (1080p), 41 Polimer News (576p), 42 Puthiya Thalaimurai (576p), 43 Puthiya Thalaimurai Express (720p), 44 Sathiyam TV (576p), 45 Tamil Janam (576p), 46 Thanthi TV (576p), 47 Velicham TV (576p)
+**News** 33–48: 33 Gem TV (720p), 34 Kalaignar Seithigal (576p), 35 Madhimugam TV (576p), 36 Malai Murasu TV (576p), 37 ME24 Tamil (720p), 38 News 7 Tamil (576p), 39 News J (720p) [Not 24/7], 40 News Tamil 24x7 (1080p), 41 News18 Tamil Nadu (1080p), 42 Polimer News (576p), 43 Puthiya Thalaimurai (576p), 44 Puthiya Thalaimurai Express (720p), 45 Sathiyam TV (576p), 46 Tamil Janam (576p), 47 Thanthi TV (576p), 48 Velicham TV (576p)
 
-**Other** 48–55: 48 Chithiram (576p), 49 DD Sports HD (1080p), 50 History TV18 HD (1080p) [Geo-blocked], 51 Imai TV (576i), 52 NDTV Good Times (1080p), 53 Puthuyugam TV (576p), 54 Shakthi TV (576p), 55 Tamilan TV (576p)
+**Other** 49–56: 49 Chithiram (576p), 50 DD Sports HD (1080p), 51 History TV18 HD (1080p) [Geo-blocked], 52 Imai TV (576i), 53 NDTV Good Times (1080p), 54 Puthuyugam TV (576p), 55 Shakthi TV (576p), 56 Tamilan TV (576p)
 
-**Hindu devotional** 56–64: 56 Aastha Tamil (480p), 57 Bhagyam TV (1080p), 58 IBC Bakthi (1080p), 59 OM TV (576p), 60 Sai TV (576p), 61 Sairam TV (576p), 62 Sankara TV (576p), 63 Sivan TV (1080p), 64 SVBC 2 (1080p)
+**Hindu devotional** 57–65: 57 Aastha Tamil (480p), 58 Bhagyam TV (1080p), 59 IBC Bakthi (1080p), 60 OM TV (576p), 61 Sai TV (576p), 62 Sairam TV (576p), 63 Sankara TV (576p), 64 Sivan TV (1080p), 65 SVBC 2 (1080p)
 
 ## English
 
-**Entertainment & comedy** 65–74: 65 AFV (1080p), 66 AXN White (United States) (576i), 67 Comedy Central (United States) (1080p), 68 Dove Channel (1080p), 69 Dry Bar Comedy+ (720p), 70 FailArmy (720p), 71 Just for Laughs Gags (1080p), 72 Mr Bean Live Action (1080p), 73 The Bob Ross Channel (1080p), 74 The Pet Collective (720p)
+**Entertainment & comedy** 66–75: 66 AFV (1080p), 67 AXN White (United States) (576i), 68 Comedy Central (United States) (1080p), 69 Dove Channel (1080p), 70 Dry Bar Comedy+ (720p), 71 FailArmy (720p), 72 Just for Laughs Gags (1080p), 73 Mr Bean Live Action (1080p), 74 The Bob Ross Channel (1080p), 75 The Pet Collective (720p)
 
-**Movies** 75–76: 75 AXN Black (United States) Romania (576i), 76 AXN CEE Romania HD (576i)
+**Movies** 76–77: 76 AXN Black (United States) Romania (576i), 77 AXN CEE Romania HD (576i)
 
-**Cartoons & anime** 77–78: 77 Animax Asia India (1080p) [Geo-blocked], 78 Mr Bean Animated (1080p)
+**Cartoons & anime** 78–79: 78 Animax Asia India (1080p) [Geo-blocked], 79 Mr Bean Animated (1080p)
 
-**Science, nature & history** 79–91: 79 Autentic History (1080p), 80 BBC Earth US (1080p), 81 Curiosity NOW EN (1080p), 82 DocuBay TV (1080p), 83 Get.factual (720p), 84 History Hit (1080p), 85 History TV18 HD (1080p) [Geo-blocked], 86 InWonder (1080p), 87 MagellanTV Now (1080p), 88 NatureTime AU (1080p), 89 UCTV (720p) [Not 24/7], 90 WildEarth (1080p), 91 Wonder (1080p)
+**Science, nature & history** 80–92: 80 Autentic History (1080p), 81 BBC Earth US (1080p), 82 Curiosity NOW EN (1080p), 83 DocuBay TV (1080p), 84 Get.factual (720p), 85 History Hit (1080p), 86 History TV18 HD (1080p) [Geo-blocked], 87 InWonder (1080p), 88 MagellanTV Now (1080p), 89 NatureTime AU (1080p), 90 UCTV (720p) [Not 24/7], 91 WildEarth (1080p), 92 Wonder (1080p)
 
-**Sports** 92–94: 92 beIN SPORTS XTRA (1080p), 93 DD Sports HD (1080p), 94 Red Bull TV (1080p)
+**Sports** 93–95: 93 beIN SPORTS XTRA (1080p), 94 DD Sports HD (1080p), 95 Red Bull TV (1080p)
 
-**Music** 95–95: 95 MTV Biggest Pop (1080p)
+**Music** 96–96: 96 MTV Biggest Pop (1080p)
 
 ## Unavailable
 
 - Vijay Takkar APAC (1080p) (VijayTakkar.in@APAC, Music): Not an HLS playlist
-- Aathavan TV (720p) (AathavanTV.uk@SD, Entertainment & comedy): Not an HLS playlist
+- Aathavan TV (720p) (AathavanTV.uk@SD, Entertainment & comedy): HTTP 404
 - Asia TV (720p) (AsiaTV.lk@HD, Entertainment & comedy): DNS lookup failed
 - DD Tamil (576p) (DDTamil.in@SD, Entertainment & comedy): Requires additional request headers
 - Monara TV (720p) [Not 24/7] (MonaraTV.lk@SD, Entertainment & comedy): [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
