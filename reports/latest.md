@@ -1,6 +1,6 @@
 # Live TV manifest report
 
-Version 30 · generated 2026-12-06T07:46:25Z · 96 channels, 36 unavailable, 29 excluded
+Version 31 · generated 2026-12-07T08:31:03Z · 96 channels, 37 unavailable, 29 excluded
 
 ## Tamil
 
@@ -31,7 +31,7 @@ Version 30 · generated 2026-12-06T07:46:25Z · 96 channels, 36 unavailable, 29 
 ## Unavailable
 
 - Vijay Takkar APAC (1080p) (VijayTakkar.in@APAC, Music): Not an HLS playlist
-- Aathavan TV (720p) (AathavanTV.uk@SD, Entertainment & comedy): HTTP 404
+- Aathavan TV (720p) (AathavanTV.uk@SD, Entertainment & comedy): Not an HLS playlist
 - Asia TV (720p) (AsiaTV.lk@HD, Entertainment & comedy): DNS lookup failed
 - DD Tamil (576p) (DDTamil.in@SD, Entertainment & comedy): Requires additional request headers
 - Monara TV (720p) [Not 24/7] (MonaraTV.lk@SD, Entertainment & comedy): [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
@@ -54,6 +54,7 @@ Version 30 · generated 2026-12-06T07:46:25Z · 96 channels, 36 unavailable, 29 
 - Warner TV Asia (720p) (WarnerTVAsia.us, Movies): Requires additional request headers
 - Boomerang (United States) (720p) (Boomerang.us, Cartoons & anime): Unsupported stream address
 - Cartoon Network Asia HD (720p) (CartoonNetworkAsia.sg, Cartoons & anime): Unsupported stream address
+- Nickelodeon Global (576p) (NickelodeonGlobal.uk, Cartoons & anime): Unsupported stream address
 - History (United States) (720p) (History.us, Science, nature & history): Unsupported stream address
 - National Geographic (United States) (720p) (NationalGeographic.us, Science, nature & history): Unsupported stream address
 - Travel Channel (Poland) (576i) (TravelChannel.pl, Science, nature & history): Unsupported stream address

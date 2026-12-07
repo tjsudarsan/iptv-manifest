@@ -1,7 +1,7 @@
 {
- "version": 30,
- "content_hash": "2987537063d53ccda09aaa0c26fbb6fab06a5ff8dbb170a08c993be19ae600de",
- "generated_at": "2026-12-06T07:46:25Z",
+ "version": 31,
+ "content_hash": "aecfad6ba40f4d0e0abb072acdd0b9fda46604d4147c9db56c102ee7e932b2f8",
+ "generated_at": "2026-12-07T08:31:03Z",
  "service_ids": {
   "7SMusic.in@SD": 9502,
   "AFV.us": 9628,
@@ -535,6 +535,10 @@
    "url": "",
    "available": false
   },
+  "NickelodeonGlobal.uk": {
+   "url": "",
+   "available": false
+  },
   "OMTV.in@SD": {
    "url": "https://mumt01.tangotv.in/O5aw8Zn3OMTV/index.m3u8",
    "available": true
@@ -762,6 +766,6 @@
  },
  "source_counts": {
   "ta": 110,
-  "en": 51
+  "en": 52
  }
 }

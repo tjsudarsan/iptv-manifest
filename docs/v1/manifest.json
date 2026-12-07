@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 30,
- "generated_at": "2026-12-06T07:46:25Z",
+ "version": 31,
+ "generated_at": "2026-12-07T08:31:03Z",
  "min_app_version": 19,
  "refresh_minutes": 360,
  "languages": [
@@ -1183,6 +1183,12 @@
   {
    "id": "CartoonNetworkAsia.sg",
    "name": "Cartoon Network Asia HD (720p)",
+   "language": "en",
+   "category": "en-cartoons"
+  },
+  {
+   "id": "NickelodeonGlobal.uk",
+   "name": "Nickelodeon Global (576p)",
    "language": "en",
    "category": "en-cartoons"
   },
