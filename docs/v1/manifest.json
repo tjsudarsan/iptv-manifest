@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 31,
- "generated_at": "2026-12-07T08:31:03Z",
+ "version": 32,
+ "generated_at": "2026-12-09T11:39:21Z",
  "min_app_version": 19,
  "refresh_minutes": 360,
  "languages": [
@@ -834,7 +834,7 @@
    "id": "AXNBlack.us",
    "service_id": 9630,
    "number": "76",
-   "name": "AXN Black (United States) Romania (576i)",
+   "name": "AXN Black (United States) Czech Republic",
    "language": "en",
    "category": "en-movies",
    "logo": "https://i.imgur.com/Peo1QiZ.png",
@@ -844,7 +844,7 @@
    "id": "AXNCEE.es",
    "service_id": 9631,
    "number": "77",
-   "name": "AXN CEE Romania HD (576i)",
+   "name": "AXN CEE",
    "language": "en",
    "category": "en-movies",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",

@@ -1,6 +1,6 @@
 # Live TV manifest report
 
-Version 31 · generated 2026-12-07T08:31:03Z · 96 channels, 37 unavailable, 29 excluded
+Version 32 · generated 2026-12-09T11:39:21Z · 96 channels, 37 unavailable, 29 excluded
 
 ## Tamil
 
@@ -18,7 +18,7 @@ Version 31 · generated 2026-12-07T08:31:03Z · 96 channels, 37 unavailable, 29 
 
 **Entertainment & comedy** 66–75: 66 AFV (1080p), 67 AXN White (United States) (576i), 68 Comedy Central (United States) (1080p), 69 Dove Channel (1080p), 70 Dry Bar Comedy+ (720p), 71 FailArmy (720p), 72 Just for Laughs Gags (1080p), 73 Mr Bean Live Action (1080p), 74 The Bob Ross Channel (1080p), 75 The Pet Collective (720p)
 
-**Movies** 76–77: 76 AXN Black (United States) Romania (576i), 77 AXN CEE Romania HD (576i)
+**Movies** 76–77: 76 AXN Black (United States) Czech Republic, 77 AXN CEE
 
 **Cartoons & anime** 78–79: 78 Animax Asia India (1080p) [Geo-blocked], 79 Mr Bean Animated (1080p)
 
