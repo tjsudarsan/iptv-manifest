@@ -1,7 +1,7 @@
 {
- "version": 32,
- "content_hash": "66e98d22c321fc7e186f0c606231292669dcaa645370b42343e857093c52f81b",
- "generated_at": "2026-12-09T11:39:21Z",
+ "version": 33,
+ "content_hash": "3582024a88a55885ca9fbf671e21057cccd055edc15232858279eb4d8e699dee",
+ "generated_at": "2026-12-11T15:21:18Z",
  "service_ids": {
   "7SMusic.in@SD": 9502,
   "AFV.us": 9628,
@@ -328,6 +328,10 @@
    "available": true
   },
   "DDTamil.in@SD": {
+   "url": "",
+   "available": false
+  },
+  "DisneyXD.us": {
    "url": "",
    "available": false
   },
@@ -766,6 +770,6 @@
  },
  "source_counts": {
   "ta": 110,
-  "en": 52
+  "en": 53
  }
 }

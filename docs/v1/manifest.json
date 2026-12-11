@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 32,
- "generated_at": "2026-12-09T11:39:21Z",
+ "version": 33,
+ "generated_at": "2026-12-11T15:21:18Z",
  "min_app_version": 19,
  "refresh_minutes": 360,
  "languages": [
@@ -1183,6 +1183,12 @@
   {
    "id": "CartoonNetworkAsia.sg",
    "name": "Cartoon Network Asia HD (720p)",
+   "language": "en",
+   "category": "en-cartoons"
+  },
+  {
+   "id": "DisneyXD.us",
+   "name": "Disney XD (United States) (1080p)",
    "language": "en",
    "category": "en-cartoons"
   },

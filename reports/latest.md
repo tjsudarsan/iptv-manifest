@@ -1,6 +1,6 @@
 # Live TV manifest report
 
-Version 32 · generated 2026-12-09T11:39:21Z · 96 channels, 37 unavailable, 29 excluded
+Version 33 · generated 2026-12-11T15:21:18Z · 96 channels, 38 unavailable, 29 excluded
 
 ## Tamil
 
@@ -54,6 +54,7 @@ Version 32 · generated 2026-12-09T11:39:21Z · 96 channels, 37 unavailable, 29 
 - Warner TV Asia (720p) (WarnerTVAsia.us, Movies): Requires additional request headers
 - Boomerang (United States) (720p) (Boomerang.us, Cartoons & anime): Unsupported stream address
 - Cartoon Network Asia HD (720p) (CartoonNetworkAsia.sg, Cartoons & anime): Unsupported stream address
+- Disney XD (United States) (1080p) (DisneyXD.us, Cartoons & anime): Unsupported stream address
 - Nickelodeon Global (576p) (NickelodeonGlobal.uk, Cartoons & anime): Unsupported stream address
 - History (United States) (720p) (History.us, Science, nature & history): Unsupported stream address
 - National Geographic (United States) (720p) (NationalGeographic.us, Science, nature & history): Unsupported stream address
