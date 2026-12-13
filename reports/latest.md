@@ -1,6 +1,6 @@
 # Live TV manifest report
 
-Version 33 · generated 2026-12-11T15:21:18Z · 96 channels, 38 unavailable, 29 excluded
+Version 34 · generated 2026-12-13T04:38:49Z · 96 channels, 35 unavailable, 29 excluded
 
 ## Tamil
 
@@ -41,11 +41,8 @@ Version 33 · generated 2026-12-11T15:21:18Z · 96 channels, 38 unavailable, 29 
 - Star Tamil Television (360p) (StarTamilTelevision.lk@SD, Entertainment & comedy): timed out
 - TV2 (Malaysia) (1080p) (TV2.my@SD, Entertainment & comedy): Requires additional request headers
 - Berita RTM (1080p) (BeritaRTM.my@SD, News): Requires additional request headers
-- Nickelodeon (India) (Nickelodeon.in@SD, Other): Unsupported stream address
 - Travelxp 4K HDR (2160p) [Geo-blocked] (Travelxp.in@4KHDR, Other): HTTP 403
 - Travelxp HD (1080p) [Geo-blocked] (Travelxp.in@HD, Other): HTTP 503
-- Win TV (576p) (WinTV.in@SD, Other): HTTP 404
-- WOW Kidz Tamil (720p) (WOWKidz.in@Tamil, Other): Unsupported stream address
 - MTV Global (MTVGlobal.uk, Entertainment & comedy): Requires additional request headers
 - AXN Crime (AXNCrime.us, Movies): Requires additional request headers
 - HBO (United States) (720p) (HBO.us, Movies): Unsupported stream address

@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 33,
- "generated_at": "2026-12-11T15:21:18Z",
+ "version": 34,
+ "generated_at": "2026-12-13T04:38:49Z",
  "min_app_version": 19,
  "refresh_minutes": 360,
  "languages": [
@@ -1109,12 +1109,6 @@
    "category": "ta-news"
   },
   {
-   "id": "Nickelodeon.in@SD",
-   "name": "Nickelodeon (India)",
-   "language": "ta",
-   "category": "ta-other"
-  },
-  {
    "id": "Travelxp.in@4KHDR",
    "name": "Travelxp 4K HDR (2160p) [Geo-blocked]",
    "language": "ta",
@@ -1123,18 +1117,6 @@
   {
    "id": "Travelxp.in@HD",
    "name": "Travelxp HD (1080p) [Geo-blocked]",
-   "language": "ta",
-   "category": "ta-other"
-  },
-  {
-   "id": "WinTV.in@SD",
-   "name": "Win TV (576p)",
-   "language": "ta",
-   "category": "ta-other"
-  },
-  {
-   "id": "WOWKidz.in@Tamil",
-   "name": "WOW Kidz Tamil (720p)",
    "language": "ta",
    "category": "ta-other"
   },

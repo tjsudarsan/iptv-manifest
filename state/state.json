@@ -1,7 +1,7 @@
 {
- "version": 33,
- "content_hash": "3582024a88a55885ca9fbf671e21057cccd055edc15232858279eb4d8e699dee",
- "generated_at": "2026-12-11T15:21:18Z",
+ "version": 34,
+ "content_hash": "1d06cc5ff6352aa77460cf689a2715b7f3fdd66695c6450e6720fafb40b7280e",
+ "generated_at": "2026-12-13T04:38:49Z",
  "service_ids": {
   "7SMusic.in@SD": 9502,
   "AFV.us": 9628,
@@ -535,10 +535,6 @@
    "url": "https://stream.ottlive.co.in/newstamil/index.m3u8",
    "available": true
   },
-  "Nickelodeon.in@SD": {
-   "url": "",
-   "available": false
-  },
   "NickelodeonGlobal.uk": {
    "url": "",
    "available": false
@@ -735,10 +731,6 @@
    "url": "",
    "available": false
   },
-  "WOWKidz.in@Tamil": {
-   "url": "",
-   "available": false
-  },
   "WarnerTVAsia.us": {
    "url": "",
    "available": false
@@ -755,10 +747,6 @@
    "url": "",
    "available": false
   },
-  "WinTV.in@SD": {
-   "url": "",
-   "available": false
-  },
   "Wonder.uk": {
    "url": "https://lds-wonder-rakuten.amagi.tv/playlist.m3u8",
    "available": true
@@ -769,7 +757,7 @@
   }
  },
  "source_counts": {
-  "ta": 110,
+  "ta": 107,
   "en": 53
  }
 }
