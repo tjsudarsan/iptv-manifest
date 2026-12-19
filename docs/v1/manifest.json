@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 35,
- "generated_at": "2026-12-15T14:07:38Z",
+ "version": 36,
+ "generated_at": "2026-12-19T05:25:44Z",
  "min_app_version": 19,
  "refresh_minutes": 360,
  "languages": [
@@ -1169,6 +1169,12 @@
    "category": "en-cartoons"
   },
   {
+   "id": "DisneyInternationalHD.in",
+   "name": "Disney International HD (1080p)",
+   "language": "en",
+   "category": "en-cartoons"
+  },
+  {
    "id": "DisneyXD.us",
    "name": "Disney XD (United States) (720p)",
    "language": "en",
@@ -1189,6 +1195,12 @@
   {
    "id": "NationalGeographic.us",
    "name": "National Geographic (United States) (720p)",
+   "language": "en",
+   "category": "en-factual"
+  },
+  {
+   "id": "NationalGeographicWild.us",
+   "name": "National Geographic Wild (United States) (1080p)",
    "language": "en",
    "category": "en-factual"
   },

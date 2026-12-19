@@ -1,7 +1,7 @@
 {
- "version": 35,
- "content_hash": "82134dda0d963ef4b935550d296590a6c5046335cf9b85049e28591f625ad739",
- "generated_at": "2026-12-15T14:07:38Z",
+ "version": 36,
+ "content_hash": "f37a9b7332ac4838ec309147a3a927c45d7b728849c6fc361476fa030d8ad608",
+ "generated_at": "2026-12-19T05:25:44Z",
  "service_ids": {
   "7SMusic.in@SD": 9502,
   "AFV.us": 9628,
@@ -331,6 +331,10 @@
    "url": "",
    "available": false
   },
+  "DisneyInternationalHD.in": {
+   "url": "",
+   "available": false
+  },
   "DisneyXD.us": {
    "url": "",
    "available": false
@@ -512,6 +516,10 @@
    "available": true
   },
   "NationalGeographic.us": {
+   "url": "",
+   "available": false
+  },
+  "NationalGeographicWild.us": {
    "url": "",
    "available": false
   },
@@ -758,6 +766,6 @@
  },
  "source_counts": {
   "ta": 107,
-  "en": 53
+  "en": 55
  }
 }
