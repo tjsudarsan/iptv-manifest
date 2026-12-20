@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 37,
- "generated_at": "2026-12-20T05:15:39Z",
+ "version": 38,
+ "generated_at": "2026-12-20T21:44:26Z",
  "min_app_version": 19,
  "refresh_minutes": 360,
  "languages": [
@@ -1159,6 +1159,12 @@
   {
    "id": "DisneyInternationalHD.in",
    "name": "Disney International HD (1080p)",
+   "language": "en",
+   "category": "en-cartoons"
+  },
+  {
+   "id": "DisneyXD.us",
+   "name": "Disney XD (United States) (720p)",
    "language": "en",
    "category": "en-cartoons"
   },

@@ -1,7 +1,7 @@
 {
- "version": 37,
- "content_hash": "6e7ffd4044036d78223e87aed29956b899aa68f3b55fbce9eaf08170d978566e",
- "generated_at": "2026-12-20T05:15:39Z",
+ "version": 38,
+ "content_hash": "39aa9b486c1370554b23ffb107f8dd62a071f7430e69320c4cf7fec0fe44283d",
+ "generated_at": "2026-12-20T21:44:26Z",
  "service_ids": {
   "7SMusic.in@SD": 9502,
   "AFV.us": 9628,
@@ -336,6 +336,10 @@
    "available": false
   },
   "DisneyInternationalHD.in": {
+   "url": "",
+   "available": false
+  },
+  "DisneyXD.us": {
    "url": "",
    "available": false
   },
@@ -750,6 +754,6 @@
  },
  "source_counts": {
   "ta": 107,
-  "en": 51
+  "en": 52
  }
 }
