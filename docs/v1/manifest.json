@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 36,
- "generated_at": "2026-12-19T05:25:44Z",
+ "version": 37,
+ "generated_at": "2026-12-20T05:15:39Z",
  "min_app_version": 19,
  "refresh_minutes": 360,
  "languages": [
@@ -754,11 +754,11 @@
    "id": "ComedyCentral.us",
    "service_id": 9640,
    "number": "68",
-   "name": "Comedy Central (United States) (1080p)",
+   "name": "Comedy Central (United States) CA",
    "language": "en",
    "category": "en-entertainment",
    "logo": "https://images.pluto.tv/channels/64f8a408bd341e000818fcda/colorLogoPNG.png",
-   "url": "https://tvnow.hostless.app/comedy-central.m3u8"
+   "url": "https://jmp2.uk/plu-64f8a408bd341e000818fcda.m3u8"
   },
   {
    "id": "DoveChannel.us",
@@ -1121,20 +1121,8 @@
    "category": "ta-other"
   },
   {
-   "id": "MTVGlobal.uk",
-   "name": "MTV Global",
-   "language": "en",
-   "category": "en-entertainment"
-  },
-  {
    "id": "AXNCrime.us",
    "name": "AXN Crime",
-   "language": "en",
-   "category": "en-movies"
-  },
-  {
-   "id": "HBO.us",
-   "name": "HBO (United States) (720p)",
    "language": "en",
    "category": "en-movies"
   },
@@ -1175,16 +1163,16 @@
    "category": "en-cartoons"
   },
   {
-   "id": "DisneyXD.us",
-   "name": "Disney XD (United States) (720p)",
-   "language": "en",
-   "category": "en-cartoons"
-  },
-  {
    "id": "NickelodeonGlobal.uk",
    "name": "Nickelodeon Global (576p)",
    "language": "en",
    "category": "en-cartoons"
+  },
+  {
+   "id": "DiscoveryScience.in",
+   "name": "Discovery Science (India) (576p)",
+   "language": "en",
+   "category": "en-factual"
   },
   {
    "id": "History.us",
@@ -1205,14 +1193,8 @@
    "category": "en-factual"
   },
   {
-   "id": "TravelChannel.pl",
-   "name": "Travel Channel (Poland) (576i)",
-   "language": "en",
-   "category": "en-factual"
-  },
-  {
    "id": "ESPN.us",
-   "name": "ESPN (United States) (432p)",
+   "name": "ESPN (United States) (720p) [Geo-blocked]",
    "language": "en",
    "category": "en-sports"
   },
@@ -1225,12 +1207,6 @@
   {
    "id": "FoxSports1.us",
    "name": "Fox Sports 1 (720p)",
-   "language": "en",
-   "category": "en-sports"
-  },
-  {
-   "id": "FoxSports2.us",
-   "name": "Fox Sports 2 (720p)",
    "language": "en",
    "category": "en-sports"
   },

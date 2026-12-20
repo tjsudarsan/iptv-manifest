@@ -1,6 +1,6 @@
 # Live TV manifest report
 
-Version 36 · generated 2026-12-19T05:25:44Z · 96 channels, 37 unavailable, 29 excluded
+Version 37 · generated 2026-12-20T05:15:39Z · 96 channels, 33 unavailable, 29 excluded
 
 ## Tamil
 
@@ -16,7 +16,7 @@ Version 36 · generated 2026-12-19T05:25:44Z · 96 channels, 37 unavailable, 29 
 
 ## English
 
-**Entertainment & comedy** 66–75: 66 AFV (1080p), 67 AXN White (United States) (576i), 68 Comedy Central (United States) (1080p), 69 Dove Channel (1080p), 70 Dry Bar Comedy+ (720p), 71 FailArmy (720p), 72 Just for Laughs Gags (1080p), 73 Mr Bean Live Action (1080p), 74 The Bob Ross Channel (1080p), 75 The Pet Collective (720p)
+**Entertainment & comedy** 66–75: 66 AFV (1080p), 67 AXN White (United States) (576i), 68 Comedy Central (United States) CA, 69 Dove Channel (1080p), 70 Dry Bar Comedy+ (720p), 71 FailArmy (720p), 72 Just for Laughs Gags (1080p), 73 Mr Bean Live Action (1080p), 74 The Bob Ross Channel (1080p), 75 The Pet Collective (720p)
 
 **Movies** 76–77: 76 AXN Black (United States) Czech Republic, 77 AXN CEE
 
@@ -43,27 +43,23 @@ Version 36 · generated 2026-12-19T05:25:44Z · 96 channels, 37 unavailable, 29 
 - Berita RTM (1080p) (BeritaRTM.my@SD, News): Requires additional request headers
 - Travelxp 4K HDR (2160p) [Geo-blocked] (Travelxp.in@4KHDR, Other): HTTP 403
 - Travelxp HD (1080p) [Geo-blocked] (Travelxp.in@HD, Other): HTTP 503
-- MTV Global (MTVGlobal.uk, Entertainment & comedy): Requires additional request headers
 - AXN Crime (AXNCrime.us, Movies): Requires additional request headers
-- HBO (United States) (720p) (HBO.us, Movies): Unsupported stream address
 - HBO Asia (720p) (HBOAsia.sg, Movies): Unsupported stream address
 - Movies Now HD (576p) (MoviesNow.in, Movies): Unsupported stream address
 - Warner TV Asia (720p) (WarnerTVAsia.us, Movies): Requires additional request headers
 - Boomerang (United States) (720p) (Boomerang.us, Cartoons & anime): Unsupported stream address
 - Cartoon Network Asia HD (720p) (CartoonNetworkAsia.sg, Cartoons & anime): Unsupported stream address
 - Disney International HD (1080p) (DisneyInternationalHD.in, Cartoons & anime): Unsupported stream address
-- Disney XD (United States) (720p) (DisneyXD.us, Cartoons & anime): Unsupported stream address
 - Nickelodeon Global (576p) (NickelodeonGlobal.uk, Cartoons & anime): Unsupported stream address
+- Discovery Science (India) (576p) (DiscoveryScience.in, Science, nature & history): Unsupported stream address
 - History (United States) (720p) (History.us, Science, nature & history): Unsupported stream address
 - National Geographic (United States) (720p) (NationalGeographic.us, Science, nature & history): Unsupported stream address
 - National Geographic Wild (United States) (1080p) (NationalGeographicWild.us, Science, nature & history): Unsupported stream address
-- Travel Channel (Poland) (576i) (TravelChannel.pl, Science, nature & history): Unsupported stream address
-- ESPN (United States) (432p) (ESPN.us, Sports): Unsupported stream address
+- ESPN (United States) (720p) [Geo-blocked] (ESPN.us, Sports): Unsupported stream address
 - ESPN 2 HD (720p) (ESPN2.us, Sports): Unsupported stream address
 - Fox Sports 1 (720p) (FoxSports1.us, Sports): Unsupported stream address
-- Fox Sports 2 (720p) (FoxSports2.us, Sports): Fails from India (TV check 2026-11-04: timeout)
 - Sky Sports F1 (720p) (SkySportsF1.uk, Sports): Requires additional request headers
-- Willow (720p) (Willow.us, Sports): Unsupported stream address
+- Willow (720p) (Willow.us, Sports): HTTP 404
 - Willow Sports (1080p) (WillowSports.us, Sports): Fails from India (TV check 2026-11-04: HTTP 403)
 - MTV Classic CA (720p) (MTVClassic.us, Music): Encrypted stream; not checked
 - MTV Live (1080p) (MTVLive.us, Music): Unsupported stream address

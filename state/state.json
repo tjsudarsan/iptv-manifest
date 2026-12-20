@@ -1,7 +1,7 @@
 {
- "version": 36,
- "content_hash": "f37a9b7332ac4838ec309147a3a927c45d7b728849c6fc361476fa030d8ad608",
- "generated_at": "2026-12-19T05:25:44Z",
+ "version": 37,
+ "content_hash": "6e7ffd4044036d78223e87aed29956b899aa68f3b55fbce9eaf08170d978566e",
+ "generated_at": "2026-12-20T05:15:39Z",
  "service_ids": {
   "7SMusic.in@SD": 9502,
   "AFV.us": 9628,
@@ -308,7 +308,7 @@
    "available": true
   },
   "ComedyCentral.us": {
-   "url": "https://tvnow.hostless.app/comedy-central.m3u8",
+   "url": "https://jmp2.uk/plu-64f8a408bd341e000818fcda.m3u8",
    "available": true
   },
   "CuriosityNOW.de": {
@@ -331,11 +331,11 @@
    "url": "",
    "available": false
   },
-  "DisneyInternationalHD.in": {
+  "DiscoveryScience.in": {
    "url": "",
    "available": false
   },
-  "DisneyXD.us": {
+  "DisneyInternationalHD.in": {
    "url": "",
    "available": false
   },
@@ -367,10 +367,6 @@
    "url": "",
    "available": false
   },
-  "FoxSports2.us": {
-   "url": "",
-   "available": false
-  },
   "GemTV.in@SD": {
    "url": "https://gemtv.circle7stream.com/gem/fcce47a8559e30755582c396ce7fce9e.sdp/playlist.m3u8",
    "available": true
@@ -378,10 +374,6 @@
   "Getfactual.us": {
    "url": "https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8",
    "available": true
-  },
-  "HBO.us": {
-   "url": "",
-   "available": false
   },
   "HBOAsia.sg": {
    "url": "",
@@ -448,10 +440,6 @@
    "available": true
   },
   "MTVClassic.us": {
-   "url": "",
-   "available": false
-  },
-  "MTVGlobal.uk": {
    "url": "",
    "available": false
   },
@@ -699,10 +687,6 @@
    "url": "https://the-pet-collective-international-dk.samsung.wurl.tv/playlist.m3u8",
    "available": true
   },
-  "TravelChannel.pl": {
-   "url": "",
-   "available": false
-  },
   "Travelxp.in@4KHDR": {
    "url": "",
    "available": false
@@ -766,6 +750,6 @@
  },
  "source_counts": {
   "ta": 107,
-  "en": 55
+  "en": 51
  }
 }
