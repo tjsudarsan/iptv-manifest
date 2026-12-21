@@ -1,7 +1,7 @@
 {
- "version": 38,
- "content_hash": "39aa9b486c1370554b23ffb107f8dd62a071f7430e69320c4cf7fec0fe44283d",
- "generated_at": "2026-12-20T21:44:26Z",
+ "version": 39,
+ "content_hash": "8acec1d650f2bd4610a30a99b1467a8fc121941b6db90d2f41858a481228d2aa",
+ "generated_at": "2026-12-21T05:52:16Z",
  "service_ids": {
   "7SMusic.in@SD": 9502,
   "AFV.us": 9628,
@@ -368,6 +368,10 @@
    "available": true
   },
   "FoxSports1.us": {
+   "url": "",
+   "available": false
+  },
+  "FoxSports2.us": {
    "url": "",
    "available": false
   },
@@ -754,6 +758,6 @@
  },
  "source_counts": {
   "ta": 107,
-  "en": 52
+  "en": 53
  }
 }

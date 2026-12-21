@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 38,
- "generated_at": "2026-12-20T21:44:26Z",
+ "version": 39,
+ "generated_at": "2026-12-21T05:52:16Z",
  "min_app_version": 19,
  "refresh_minutes": 360,
  "languages": [
@@ -1200,19 +1200,25 @@
   },
   {
    "id": "ESPN.us",
-   "name": "ESPN (United States) (720p) [Geo-blocked]",
+   "name": "ESPN (United States) (1080p)",
    "language": "en",
    "category": "en-sports"
   },
   {
    "id": "ESPN2.us",
-   "name": "ESPN 2 HD (720p)",
+   "name": "ESPN 2 (1080p)",
    "language": "en",
    "category": "en-sports"
   },
   {
    "id": "FoxSports1.us",
    "name": "Fox Sports 1 (720p)",
+   "language": "en",
+   "category": "en-sports"
+  },
+  {
+   "id": "FoxSports2.us",
+   "name": "Fox Sports 2 (1080p)",
    "language": "en",
    "category": "en-sports"
   },
