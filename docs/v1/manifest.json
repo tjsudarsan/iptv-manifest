@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 39,
- "generated_at": "2026-12-21T05:52:16Z",
+ "version": 40,
+ "generated_at": "2026-12-22T00:46:33Z",
  "min_app_version": 19,
  "refresh_minutes": 360,
  "languages": [
@@ -1176,7 +1176,7 @@
   },
   {
    "id": "DiscoveryScience.in",
-   "name": "Discovery Science (India) (576p)",
+   "name": "Discovery Science (India) (1080p)",
    "language": "en",
    "category": "en-factual"
   },
