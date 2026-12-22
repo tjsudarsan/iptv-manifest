@@ -1,12 +1,12 @@
 # Live TV manifest report
 
-Version 40 · generated 2026-12-22T00:46:33Z · 96 channels, 35 unavailable, 29 excluded
+Version 41 · generated 2026-12-22T14:18:29Z · 96 channels, 35 unavailable, 29 excluded
 
 ## Tamil
 
 **Music** 1–8: 1 Isai Aruvi (396p), 2 Raj Musix Tamil (1080p), 3 7S Music (576p), 4 Peppers TV (751p), 5 Tunes 6 (720p), 6 Ultimate TV (1080p), 7 Sana Plus (1080p), 8 Aaryaa TV (1080p)
 
-**Entertainment & comedy** 9–32: 9 Kalaignar TV (396p), 10 Sirippoli TV (576p), 11 Star Vijay UK (396p), 12 Colors Tamil HD (720p), 13 Raj TV (1080p), 14 Polimer TV (720p), 15 Kalaignar Murasu (396p), 16 DD Tamil HD (1080p), 17 IBC Tamil (1080p), 18 Makkal TV (576i), 19 Marutam TV (1080p), 20 NH Tamil Gold (1080p), 21 NTC TV (720p), 22 Oli TV (India) (1080p), 23 Raj Digital Plus (1080p), 24 Sana TV (1080p), 25 Sooriyan TV (1080p), 26 Subin TV (1080p), 27 Suriya TV (1080p), 28 Suriyan TV (576p), 29 Thalaa TV (1080p), 30 Thanthi One (576p), 31 Vasanth TV (576p), 32 Vendhar TV (576p)
+**Entertainment & comedy** 9–32: 9 Kalaignar TV (396p), 10 Sirippoli TV (576p), 11 Star Vijay UK (396p), 12 Colors Tamil HD (720p), 13 Raj TV (1080p), 14 Polimer TV (720p), 15 Kalaignar Murasu (396p), 16 DD Tamil HD (1080p), 17 IBC Tamil (1080p), 18 Makkal TV (576i), 19 Marutam TV (1080p), 20 NH Tamil Gold (1080p), 21 NTC TV (720p), 22 Oli TV (1080p), 23 Raj Digital Plus (1080p), 24 Sana TV (1080p), 25 Sooriyan TV (1080p), 26 Subin TV (1080p), 27 Suriya TV (1080p), 28 Suriyan TV (576p), 29 Thalaa TV (1080p), 30 Thanthi One (576p), 31 Vasanth TV (576p), 32 Vendhar TV (576p)
 
 **News** 33–48: 33 Gem TV (720p), 34 Kalaignar Seithigal (576p), 35 Madhimugam TV (576p), 36 Malai Murasu TV (576p), 37 ME24 Tamil (720p), 38 News 7 Tamil (576p), 39 News J (720p) [Not 24/7], 40 News Tamil 24x7 (1080p), 41 News18 Tamil Nadu (1080p), 42 Polimer News (576p), 43 Puthiya Thalaimurai (576p), 44 Puthiya Thalaimurai Express (720p), 45 Sathiyam TV (576p), 46 Tamil Janam (576p), 47 Thanthi TV (576p), 48 Velicham TV (576p)
 
@@ -16,9 +16,9 @@ Version 40 · generated 2026-12-22T00:46:33Z · 96 channels, 35 unavailable, 29 
 
 ## English
 
-**Entertainment & comedy** 66–75: 66 AFV (1080p), 67 AXN White (United States) (576i), 68 Comedy Central (United States) CA, 69 Dove Channel (1080p), 70 Dry Bar Comedy+ (720p), 71 FailArmy (720p), 72 Just for Laughs Gags (1080p), 73 Mr Bean Live Action (1080p), 74 The Bob Ross Channel (1080p), 75 The Pet Collective (720p)
+**Entertainment & comedy** 66–75: 66 AFV (1080p), 67 AXN White (576i), 68 Comedy Central CA, 69 Dove Channel (1080p), 70 Dry Bar Comedy+ (720p), 71 FailArmy (720p), 72 Just for Laughs Gags (1080p), 73 Mr Bean Live Action (1080p), 74 The Bob Ross Channel (1080p), 75 The Pet Collective (720p)
 
-**Movies** 76–77: 76 AXN Black (United States) Czech Republic, 77 AXN CEE
+**Movies** 76–77: 76 AXN Black Hungary (576p), 77 AXN CEE Romania HD (1080i)
 
 **Cartoons & anime** 78–79: 78 Animax Asia India (1080p) [Geo-blocked], 79 Mr Bean Animated (1080p)
 
@@ -39,24 +39,24 @@ Version 40 · generated 2026-12-22T00:46:33Z · 96 channels, 35 unavailable, 29 
 - NDTV LANKA (1080p) (NDTVLANKA.lk@SD, Entertainment & comedy): [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
 - Okey (1080p) (Okey.my@SD, Entertainment & comedy): Requires additional request headers
 - Star Tamil Television (360p) (StarTamilTelevision.lk@SD, Entertainment & comedy): timed out
-- TV2 (Malaysia) (1080p) (TV2.my@SD, Entertainment & comedy): Requires additional request headers
+- TV2 (1080p) (TV2.my@SD, Entertainment & comedy): Requires additional request headers
 - Berita RTM (1080p) (BeritaRTM.my@SD, News): Requires additional request headers
 - Travelxp 4K HDR (2160p) [Geo-blocked] (Travelxp.in@4KHDR, Other): HTTP 403
 - Travelxp HD (1080p) [Geo-blocked] (Travelxp.in@HD, Other): HTTP 503
 - AXN Crime (AXNCrime.us, Movies): Requires additional request headers
-- HBO Asia (720p) (HBOAsia.sg, Movies): Unsupported stream address
+- HBO Asia Taiwan (1080p) (HBOAsia.sg, Movies): Unsupported stream address
 - Movies Now HD (576p) (MoviesNow.in, Movies): Unsupported stream address
 - Warner TV Asia (720p) (WarnerTVAsia.us, Movies): Requires additional request headers
-- Boomerang (United States) (720p) (Boomerang.us, Cartoons & anime): Unsupported stream address
+- Boomerang (720p) (Boomerang.us, Cartoons & anime): Unsupported stream address
 - Cartoon Network Asia HD (720p) (CartoonNetworkAsia.sg, Cartoons & anime): Unsupported stream address
 - Disney International HD (1080p) (DisneyInternationalHD.in, Cartoons & anime): Unsupported stream address
-- Disney XD (United States) (720p) (DisneyXD.us, Cartoons & anime): Unsupported stream address
+- Disney XD (720p) (DisneyXD.us, Cartoons & anime): Unsupported stream address
 - Nickelodeon Global (576p) (NickelodeonGlobal.uk, Cartoons & anime): Unsupported stream address
-- Discovery Science (India) (1080p) (DiscoveryScience.in, Science, nature & history): Unsupported stream address
-- History (United States) (720p) (History.us, Science, nature & history): Unsupported stream address
-- National Geographic (United States) (720p) (NationalGeographic.us, Science, nature & history): Unsupported stream address
-- National Geographic Wild (United States) (1080p) (NationalGeographicWild.us, Science, nature & history): Unsupported stream address
-- ESPN (United States) (1080p) (ESPN.us, Sports): Unsupported stream address
+- Discovery Science (1080p) (DiscoveryScience.in, Science, nature & history): Unsupported stream address
+- History (720p) (History.us, Science, nature & history): Unsupported stream address
+- National Geographic (720p) (NationalGeographic.us, Science, nature & history): Unsupported stream address
+- National Geographic Wild (1080p) (NationalGeographicWild.us, Science, nature & history): Unsupported stream address
+- ESPN (1080p) (ESPN.us, Sports): Unsupported stream address
 - ESPN 2 (1080p) (ESPN2.us, Sports): Unsupported stream address
 - Fox Sports 1 (720p) (FoxSports1.us, Sports): Unsupported stream address
 - Fox Sports 2 (1080p) (FoxSports2.us, Sports): Fails from India (TV check 2026-11-04: timeout)
@@ -80,7 +80,7 @@ Version 40 · generated 2026-12-22T00:46:33Z · 96 channels, 35 unavailable, 29 
 - Hebron TV (1080p) (HebronTV.in@SD): Excluded: devotional channel outside Hindu selection
 - Hosanna TV (720p) (HosannaTV.in@Tamil): Excluded: devotional channel outside Hindu selection
 - Joy TV (1080p) (JoyTV.in@SD): Excluded: devotional channel outside Hindu selection
-- Life TV (India) (720p) (LifeTV.in@SD): Excluded: devotional channel outside Hindu selection
+- Life TV (720p) (LifeTV.in@SD): Excluded: devotional channel outside Hindu selection
 - MK Six (576p) (MKSix.in@SD): Excluded: owner channel selection
 - M Nadu TV (576p) (MNaduTV.in@SD): Excluded: owner channel selection
 - MTA6 Asia (1080p) (MTA6Asia.uk@SD): Excluded: devotional channel outside Hindu selection
