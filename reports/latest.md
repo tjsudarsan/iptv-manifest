@@ -1,6 +1,6 @@
 # Live TV manifest report
 
-Version 42 · generated 2026-12-23T06:13:19Z · 96 channels, 35 unavailable, 29 excluded
+Version 43 · generated 2026-12-23T13:59:31Z · 96 channels, 37 unavailable, 29 excluded
 
 ## Tamil
 
@@ -34,6 +34,8 @@ Version 42 · generated 2026-12-23T06:13:19Z · 96 channels, 35 unavailable, 29 
 - Aathavan TV (720p) (AathavanTV.uk@SD, Entertainment & comedy): Not an HLS playlist
 - Asia TV (720p) (AsiaTV.lk@HD, Entertainment & comedy): DNS lookup failed
 - DD Tamil (576p) (DDTamil.in@SD, Entertainment & comedy): Requires additional request headers
+- Discovery Channel (India) (576p) (DiscoveryChannel.in@SD, Entertainment & comedy): Unsupported stream address
+- Discovery Channel (India) HD (1080p) (DiscoveryChannel.in@HD, Entertainment & comedy): Unsupported stream address
 - Monara TV (720p) [Not 24/7] (MonaraTV.lk@SD, Entertainment & comedy): [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
 - Movies Now HD (576p) (MoviesNow.in@HD, Entertainment & comedy): Unsupported stream address
 - NDTV LANKA (1080p) (NDTVLANKA.lk@SD, Entertainment & comedy): [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)
@@ -52,6 +54,7 @@ Version 42 · generated 2026-12-23T06:13:19Z · 96 channels, 35 unavailable, 29 
 - Disney International HD (1080p) (DisneyInternationalHD.in, Cartoons & anime): Unsupported stream address
 - Disney XD (United States) (720p) (DisneyXD.us, Cartoons & anime): Unsupported stream address
 - Nickelodeon Global (576p) (NickelodeonGlobal.uk, Cartoons & anime): Unsupported stream address
+- Discovery Channel (India) (576p) (DiscoveryChannel.in, Science, nature & history): Unsupported stream address
 - Discovery Science (India) (1080p) (DiscoveryScience.in, Science, nature & history): Unsupported stream address
 - History (United States) (720p) (History.us, Science, nature & history): Unsupported stream address
 - National Geographic (United States) (720p) (NationalGeographic.us, Science, nature & history): Unsupported stream address
@@ -60,7 +63,6 @@ Version 42 · generated 2026-12-23T06:13:19Z · 96 channels, 35 unavailable, 29 
 - ESPN 2 (1080p) (ESPN2.us, Sports): Unsupported stream address
 - Fox Sports 1 (720p) (FoxSports1.us, Sports): Unsupported stream address
 - Fox Sports 2 (1080p) (FoxSports2.us, Sports): Fails from India (TV check 2026-11-04: timeout)
-- Sky Sports F1 (720p) (SkySportsF1.uk, Sports): Requires additional request headers
 - Willow (720p) (Willow.us, Sports): HTTP 404
 - Willow Sports (1080p) (WillowSports.us, Sports): Fails from India (TV check 2026-11-04: HTTP 403)
 - MTV Classic CA (720p) (MTVClassic.us, Music): Encrypted stream; not checked

@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 42,
- "generated_at": "2026-12-23T06:13:19Z",
+ "version": 43,
+ "generated_at": "2026-12-23T13:59:31Z",
  "min_app_version": 19,
  "refresh_minutes": 360,
  "languages": [
@@ -1067,6 +1067,18 @@
    "category": "ta-entertainment"
   },
   {
+   "id": "DiscoveryChannel.in@SD",
+   "name": "Discovery Channel (India) (576p)",
+   "language": "ta",
+   "category": "ta-entertainment"
+  },
+  {
+   "id": "DiscoveryChannel.in@HD",
+   "name": "Discovery Channel (India) HD (1080p)",
+   "language": "ta",
+   "category": "ta-entertainment"
+  },
+  {
    "id": "MonaraTV.lk@SD",
    "name": "Monara TV (720p) [Not 24/7]",
    "language": "ta",
@@ -1175,6 +1187,12 @@
    "category": "en-cartoons"
   },
   {
+   "id": "DiscoveryChannel.in",
+   "name": "Discovery Channel (India) (576p)",
+   "language": "en",
+   "category": "en-factual"
+  },
+  {
    "id": "DiscoveryScience.in",
    "name": "Discovery Science (India) (1080p)",
    "language": "en",
@@ -1219,12 +1237,6 @@
   {
    "id": "FoxSports2.us",
    "name": "Fox Sports 2 (1080p)",
-   "language": "en",
-   "category": "en-sports"
-  },
-  {
-   "id": "SkySportsF1.uk",
-   "name": "Sky Sports F1 (720p)",
    "language": "en",
    "category": "en-sports"
   },
