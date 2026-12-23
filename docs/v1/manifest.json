@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 41,
- "generated_at": "2026-12-22T14:18:29Z",
+ "version": 42,
+ "generated_at": "2026-12-23T06:13:19Z",
  "min_app_version": 19,
  "refresh_minutes": 360,
  "languages": [
@@ -294,7 +294,7 @@
    "id": "OliTV.in@SD",
    "service_id": 9571,
    "number": "22",
-   "name": "Oli TV (1080p)",
+   "name": "Oli TV (India) (1080p)",
    "language": "ta",
    "category": "ta-entertainment",
    "logo": "https://i.ibb.co/XfvTQyJn/main-removebg-preview.png",
@@ -744,7 +744,7 @@
    "id": "AXNWhite.us",
    "service_id": 9633,
    "number": "67",
-   "name": "AXN White (576i)",
+   "name": "AXN White (United States) (576i)",
    "language": "en",
    "category": "en-entertainment",
    "logo": "https://i.imgur.com/47IKxmt.png",
@@ -754,7 +754,7 @@
    "id": "ComedyCentral.us",
    "service_id": 9640,
    "number": "68",
-   "name": "Comedy Central CA",
+   "name": "Comedy Central (United States) CA",
    "language": "en",
    "category": "en-entertainment",
    "logo": "https://images.pluto.tv/channels/64f8a408bd341e000818fcda/colorLogoPNG.png",
@@ -834,7 +834,7 @@
    "id": "AXNBlack.us",
    "service_id": 9630,
    "number": "76",
-   "name": "AXN Black Hungary (576p)",
+   "name": "AXN Black (United States) Czech Republic",
    "language": "en",
    "category": "en-movies",
    "logo": "https://i.imgur.com/Peo1QiZ.png",
@@ -844,7 +844,7 @@
    "id": "AXNCEE.es",
    "service_id": 9631,
    "number": "77",
-   "name": "AXN CEE Romania HD (1080i)",
+   "name": "AXN CEE",
    "language": "en",
    "category": "en-movies",
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
@@ -1098,7 +1098,7 @@
   },
   {
    "id": "TV2.my@SD",
-   "name": "TV2 (1080p)",
+   "name": "TV2 (Malaysia) (1080p)",
    "language": "ta",
    "category": "ta-entertainment"
   },
@@ -1128,7 +1128,7 @@
   },
   {
    "id": "HBOAsia.sg",
-   "name": "HBO Asia Taiwan (1080p)",
+   "name": "HBO Asia (720p)",
    "language": "en",
    "category": "en-movies"
   },
@@ -1146,7 +1146,7 @@
   },
   {
    "id": "Boomerang.us",
-   "name": "Boomerang (720p)",
+   "name": "Boomerang (United States) (720p)",
    "language": "en",
    "category": "en-cartoons"
   },
@@ -1164,7 +1164,7 @@
   },
   {
    "id": "DisneyXD.us",
-   "name": "Disney XD (720p)",
+   "name": "Disney XD (United States) (720p)",
    "language": "en",
    "category": "en-cartoons"
   },
@@ -1176,31 +1176,31 @@
   },
   {
    "id": "DiscoveryScience.in",
-   "name": "Discovery Science (1080p)",
+   "name": "Discovery Science (India) (1080p)",
    "language": "en",
    "category": "en-factual"
   },
   {
    "id": "History.us",
-   "name": "History (720p)",
+   "name": "History (United States) (720p)",
    "language": "en",
    "category": "en-factual"
   },
   {
    "id": "NationalGeographic.us",
-   "name": "National Geographic (720p)",
+   "name": "National Geographic (United States) (720p)",
    "language": "en",
    "category": "en-factual"
   },
   {
    "id": "NationalGeographicWild.us",
-   "name": "National Geographic Wild (1080p)",
+   "name": "National Geographic Wild (United States) (1080p)",
    "language": "en",
    "category": "en-factual"
   },
   {
    "id": "ESPN.us",
-   "name": "ESPN (1080p)",
+   "name": "ESPN (United States) (1080p)",
    "language": "en",
    "category": "en-sports"
   },
