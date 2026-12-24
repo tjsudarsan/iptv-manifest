@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 43,
- "generated_at": "2026-12-23T13:59:31Z",
+ "version": 44,
+ "generated_at": "2026-12-24T23:03:08Z",
  "min_app_version": 19,
  "refresh_minutes": 360,
  "languages": [
@@ -1249,6 +1249,12 @@
   {
    "id": "WillowSports.us",
    "name": "Willow Sports (1080p)",
+   "language": "en",
+   "category": "en-sports"
+  },
+  {
+   "id": "WWENetwork.us",
+   "name": "WWE Network (1080p)",
    "language": "en",
    "category": "en-sports"
   },

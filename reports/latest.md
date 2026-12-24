@@ -1,6 +1,6 @@
 # Live TV manifest report
 
-Version 43 · generated 2026-12-23T13:59:31Z · 96 channels, 37 unavailable, 29 excluded
+Version 44 · generated 2026-12-24T23:03:08Z · 96 channels, 38 unavailable, 29 excluded
 
 ## Tamil
 
@@ -65,6 +65,7 @@ Version 43 · generated 2026-12-23T13:59:31Z · 96 channels, 37 unavailable, 29 
 - Fox Sports 2 (1080p) (FoxSports2.us, Sports): Fails from India (TV check 2026-11-04: timeout)
 - Willow (720p) (Willow.us, Sports): HTTP 404
 - Willow Sports (1080p) (WillowSports.us, Sports): Fails from India (TV check 2026-11-04: HTTP 403)
+- WWE Network (1080p) (WWENetwork.us, Sports): Unsupported stream address
 - MTV Classic CA (720p) (MTVClassic.us, Music): Encrypted stream; not checked
 - MTV Live (1080p) (MTVLive.us, Music): Unsupported stream address
 
