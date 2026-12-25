@@ -1,6 +1,6 @@
 # Live TV manifest report
 
-Version 44 · generated 2026-12-24T23:03:08Z · 96 channels, 38 unavailable, 29 excluded
+Version 45 · generated 2026-12-25T14:05:57Z · 96 channels, 39 unavailable, 29 excluded
 
 ## Tamil
 
@@ -59,11 +59,12 @@ Version 44 · generated 2026-12-24T23:03:08Z · 96 channels, 38 unavailable, 29 
 - History (United States) (720p) (History.us, Science, nature & history): Unsupported stream address
 - National Geographic (United States) (720p) (NationalGeographic.us, Science, nature & history): Unsupported stream address
 - National Geographic Wild (United States) (1080p) (NationalGeographicWild.us, Science, nature & history): Unsupported stream address
+- TLC (India) (576p) (TLC.in, Science, nature & history): Unsupported stream address
 - ESPN (United States) (1080p) (ESPN.us, Sports): Unsupported stream address
 - ESPN 2 (1080p) (ESPN2.us, Sports): Unsupported stream address
 - Fox Sports 1 (720p) (FoxSports1.us, Sports): Unsupported stream address
 - Fox Sports 2 (1080p) (FoxSports2.us, Sports): Fails from India (TV check 2026-11-04: timeout)
-- Willow (720p) (Willow.us, Sports): HTTP 404
+- Willow (720p) (Willow.us, Sports): [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)
 - Willow Sports (1080p) (WillowSports.us, Sports): Fails from India (TV check 2026-11-04: HTTP 403)
 - WWE Network (1080p) (WWENetwork.us, Sports): Unsupported stream address
 - MTV Classic CA (720p) (MTVClassic.us, Music): Encrypted stream; not checked

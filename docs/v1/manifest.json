@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 44,
- "generated_at": "2026-12-24T23:03:08Z",
+ "version": 45,
+ "generated_at": "2026-12-25T14:05:57Z",
  "min_app_version": 19,
  "refresh_minutes": 360,
  "languages": [
@@ -1213,6 +1213,12 @@
   {
    "id": "NationalGeographicWild.us",
    "name": "National Geographic Wild (United States) (1080p)",
+   "language": "en",
+   "category": "en-factual"
+  },
+  {
+   "id": "TLC.in",
+   "name": "TLC (India) (576p)",
    "language": "en",
    "category": "en-factual"
   },

@@ -1,7 +1,7 @@
 {
- "version": 44,
- "content_hash": "97cfab62c351efcdf3be19da833175527a60cf6c92c84fd6a1de0d403da5a7c7",
- "generated_at": "2026-12-24T23:03:08Z",
+ "version": 45,
+ "content_hash": "b477e70f3db6f8b5da1394ac30f604ebb1838ef847c37a153cc7f061da4126b7",
+ "generated_at": "2026-12-25T14:05:57Z",
  "service_ids": {
   "7SMusic.in@SD": 9502,
   "AFV.us": 9628,
@@ -671,6 +671,10 @@
    "url": "https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8",
    "available": true
   },
+  "TLC.in": {
+   "url": "",
+   "available": false
+  },
   "TV2.my@SD": {
    "url": "",
    "available": false
@@ -770,6 +774,6 @@
  },
  "source_counts": {
   "ta": 109,
-  "en": 54
+  "en": 55
  }
 }
