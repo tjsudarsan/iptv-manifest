@@ -1,6 +1,6 @@
 # Live TV manifest report
 
-Version 46 · generated 2026-12-28T06:53:53Z · 96 channels, 37 unavailable, 29 excluded
+Version 47 · generated 2026-12-28T22:40:20Z · 96 channels, 44 unavailable, 29 excluded
 
 ## Tamil
 
@@ -43,6 +43,9 @@ Version 46 · generated 2026-12-28T06:53:53Z · 96 channels, 37 unavailable, 29 
 - Star Tamil Television (360p) (StarTamilTelevision.lk@SD, Entertainment & comedy): timed out
 - TV2 (Malaysia) (1080p) (TV2.my@SD, Entertainment & comedy): Requires additional request headers
 - Berita RTM (1080p) (BeritaRTM.my@SD, News): Requires additional request headers
+- Animal Planet (India) (576p) (AnimalPlanet.in@SD, Other): Unsupported stream address
+- Animal Planet (India) HD (1080p) (AnimalPlanet.in@HD, Other): Unsupported stream address
+- Discovery Kids (576p) (DiscoveryKids.in@SD, Other): Unsupported stream address
 - Travelxp 4K HDR (2160p) [Geo-blocked] (Travelxp.in@4KHDR, Other): HTTP 403
 - Travelxp HD (1080p) [Geo-blocked] (Travelxp.in@HD, Other): HTTP 503
 - AXN Crime (AXNCrime.us, Movies): Requires additional request headers
@@ -51,14 +54,18 @@ Version 46 · generated 2026-12-28T06:53:53Z · 96 channels, 37 unavailable, 29 
 - Warner TV Asia (720p) (WarnerTVAsia.us, Movies): Requires additional request headers
 - Boomerang (United States) (720p) (Boomerang.us, Cartoons & anime): Unsupported stream address
 - Cartoon Network Asia HD (720p) (CartoonNetworkAsia.sg, Cartoons & anime): Unsupported stream address
+- Discovery Kids (576p) (DiscoveryKids.in, Cartoons & anime): Unsupported stream address
 - Disney International HD (1080p) (DisneyInternationalHD.in, Cartoons & anime): Unsupported stream address
 - Disney XD (United States) (1080p) (DisneyXD.us, Cartoons & anime): Unsupported stream address
 - Nickelodeon Global (576p) (NickelodeonGlobal.uk, Cartoons & anime): Unsupported stream address
+- Animal Planet (India) (576p) (AnimalPlanet.in, Science, nature & history): Unsupported stream address
 - Discovery Channel (India) (576p) (DiscoveryChannel.in, Science, nature & history): Unsupported stream address
+- Discovery Science (India) (576p) (DiscoveryScience.in, Science, nature & history): Unsupported stream address
 - History (United States) (720p) (History.us, Science, nature & history): Unsupported stream address
 - National Geographic (United States) (720p) (NationalGeographic.us, Science, nature & history): Unsupported stream address
 - National Geographic Wild (United States) (1080p) (NationalGeographicWild.us, Science, nature & history): Unsupported stream address
 - TLC (India) (576p) (TLC.in, Science, nature & history): Unsupported stream address
+- Discovery Turbo (India) (576p) (DiscoveryTurbo.in, Sports): Unsupported stream address
 - ESPN (United States) (1080p) (ESPN.us, Sports): Unsupported stream address
 - ESPN 2 (1080p) (ESPN2.us, Sports): Unsupported stream address
 - Fox Sports 1 (720p) (FoxSports1.us, Sports): Unsupported stream address

@@ -1,7 +1,7 @@
 {
- "version": 46,
- "content_hash": "76825b599e791f4ca8f4b7ba583c1312b8754f31776606a70d3bf30780010cb0",
- "generated_at": "2026-12-28T06:53:53Z",
+ "version": 47,
+ "content_hash": "c3d50e03a6714992e7fab69b927f1499c0515d45383609a1d86f6469a57fae42",
+ "generated_at": "2026-12-28T22:40:20Z",
  "service_ids": {
   "7SMusic.in@SD": 9502,
   "AFV.us": 9628,
@@ -267,6 +267,18 @@
    "url": "",
    "available": false
   },
+  "AnimalPlanet.in": {
+   "url": "",
+   "available": false
+  },
+  "AnimalPlanet.in@HD": {
+   "url": "",
+   "available": false
+  },
+  "AnimalPlanet.in@SD": {
+   "url": "",
+   "available": false
+  },
   "AnimaxAsia.sg": {
    "url": "https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8",
    "available": true
@@ -340,6 +352,22 @@
    "available": false
   },
   "DiscoveryChannel.in@SD": {
+   "url": "",
+   "available": false
+  },
+  "DiscoveryKids.in": {
+   "url": "",
+   "available": false
+  },
+  "DiscoveryKids.in@SD": {
+   "url": "",
+   "available": false
+  },
+  "DiscoveryScience.in": {
+   "url": "",
+   "available": false
+  },
+  "DiscoveryTurbo.in": {
    "url": "",
    "available": false
   },
@@ -765,7 +793,7 @@
   }
  },
  "source_counts": {
-  "ta": 109,
-  "en": 53
+  "ta": 112,
+  "en": 57
  }
 }
