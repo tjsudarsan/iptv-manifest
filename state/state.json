@@ -1,7 +1,7 @@
 {
- "version": 45,
- "content_hash": "b477e70f3db6f8b5da1394ac30f604ebb1838ef847c37a153cc7f061da4126b7",
- "generated_at": "2026-12-25T14:05:57Z",
+ "version": 46,
+ "content_hash": "76825b599e791f4ca8f4b7ba583c1312b8754f31776606a70d3bf30780010cb0",
+ "generated_at": "2026-12-28T06:53:53Z",
  "service_ids": {
   "7SMusic.in@SD": 9502,
   "AFV.us": 9628,
@@ -340,10 +340,6 @@
    "available": false
   },
   "DiscoveryChannel.in@SD": {
-   "url": "",
-   "available": false
-  },
-  "DiscoveryScience.in": {
    "url": "",
    "available": false
   },
@@ -743,10 +739,6 @@
    "url": "",
    "available": false
   },
-  "WWENetwork.us": {
-   "url": "",
-   "available": false
-  },
   "WarnerTVAsia.us": {
    "url": "",
    "available": false
@@ -774,6 +766,6 @@
  },
  "source_counts": {
   "ta": 109,
-  "en": 55
+  "en": 53
  }
 }

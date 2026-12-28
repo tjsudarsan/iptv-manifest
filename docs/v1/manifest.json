@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 45,
- "generated_at": "2026-12-25T14:05:57Z",
+ "version": 46,
+ "generated_at": "2026-12-28T06:53:53Z",
  "min_app_version": 19,
  "refresh_minutes": 360,
  "languages": [
@@ -1176,7 +1176,7 @@
   },
   {
    "id": "DisneyXD.us",
-   "name": "Disney XD (United States) (720p)",
+   "name": "Disney XD (United States) (1080p)",
    "language": "en",
    "category": "en-cartoons"
   },
@@ -1189,12 +1189,6 @@
   {
    "id": "DiscoveryChannel.in",
    "name": "Discovery Channel (India) (576p)",
-   "language": "en",
-   "category": "en-factual"
-  },
-  {
-   "id": "DiscoveryScience.in",
-   "name": "Discovery Science (India) (1080p)",
    "language": "en",
    "category": "en-factual"
   },
@@ -1255,12 +1249,6 @@
   {
    "id": "WillowSports.us",
    "name": "Willow Sports (1080p)",
-   "language": "en",
-   "category": "en-sports"
-  },
-  {
-   "id": "WWENetwork.us",
-   "name": "WWE Network (1080p)",
    "language": "en",
    "category": "en-sports"
   },
