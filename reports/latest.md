@@ -1,6 +1,6 @@
 # Live TV manifest report
 
-Version 47 · generated 2026-12-28T22:40:20Z · 96 channels, 44 unavailable, 29 excluded
+Version 48 · generated 2026-12-29T07:21:34Z · 96 channels, 44 unavailable, 29 excluded
 
 ## Tamil
 
@@ -62,7 +62,7 @@ Version 47 · generated 2026-12-28T22:40:20Z · 96 channels, 44 unavailable, 29 
 - Discovery Channel (India) (576p) (DiscoveryChannel.in, Science, nature & history): Unsupported stream address
 - Discovery Science (India) (576p) (DiscoveryScience.in, Science, nature & history): Unsupported stream address
 - History (United States) (720p) (History.us, Science, nature & history): Unsupported stream address
-- National Geographic (United States) (720p) (NationalGeographic.us, Science, nature & history): Unsupported stream address
+- National Geographic (United States) (1080p) (NationalGeographic.us, Science, nature & history): Unsupported stream address
 - National Geographic Wild (United States) (1080p) (NationalGeographicWild.us, Science, nature & history): Unsupported stream address
 - TLC (India) (576p) (TLC.in, Science, nature & history): Unsupported stream address
 - Discovery Turbo (India) (576p) (DiscoveryTurbo.in, Sports): Unsupported stream address
@@ -72,7 +72,7 @@ Version 47 · generated 2026-12-28T22:40:20Z · 96 channels, 44 unavailable, 29 
 - Fox Sports 2 (1080p) (FoxSports2.us, Sports): Fails from India (TV check 2026-11-04: timeout)
 - Willow (720p) (Willow.us, Sports): HTTP 404
 - Willow Sports (1080p) (WillowSports.us, Sports): Fails from India (TV check 2026-11-04: HTTP 403)
-- MTV Classic CA (720p) (MTVClassic.us, Music): Encrypted stream; not checked
+- MTV Classic CA (720p) (MTVClassic.us, Music): The read operation timed out
 - MTV Live (1080p) (MTVLive.us, Music): Unsupported stream address
 
 ## Excluded
