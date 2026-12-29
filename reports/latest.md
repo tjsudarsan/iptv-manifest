@@ -1,6 +1,6 @@
 # Live TV manifest report
 
-Version 48 · generated 2026-12-29T07:21:34Z · 96 channels, 44 unavailable, 29 excluded
+Version 49 · generated 2026-12-29T20:07:10Z · 96 channels, 43 unavailable, 29 excluded
 
 ## Tamil
 
@@ -30,7 +30,7 @@ Version 48 · generated 2026-12-29T07:21:34Z · 96 channels, 44 unavailable, 29 
 
 ## Unavailable
 
-- Vijay Takkar APAC (1080p) (VijayTakkar.in@APAC, Music): Not an HLS playlist
+- Vijay Takkar APAC (1080p) (VijayTakkar.in@APAC, Music): Incomplete response (IncompleteRead)
 - Aathavan TV (720p) (AathavanTV.uk@SD, Entertainment & comedy): Not an HLS playlist
 - Asia TV (720p) (AsiaTV.lk@HD, Entertainment & comedy): DNS lookup failed
 - DD Tamil (576p) (DDTamil.in@SD, Entertainment & comedy): Requires additional request headers
@@ -56,8 +56,7 @@ Version 48 · generated 2026-12-29T07:21:34Z · 96 channels, 44 unavailable, 29 
 - Cartoon Network Asia HD (720p) (CartoonNetworkAsia.sg, Cartoons & anime): Unsupported stream address
 - Discovery Kids (576p) (DiscoveryKids.in, Cartoons & anime): Unsupported stream address
 - Disney International HD (1080p) (DisneyInternationalHD.in, Cartoons & anime): Unsupported stream address
-- Disney XD (United States) (1080p) (DisneyXD.us, Cartoons & anime): Unsupported stream address
-- Nickelodeon Global (576p) (NickelodeonGlobal.uk, Cartoons & anime): Unsupported stream address
+- Disney XD (United States) (720p) (DisneyXD.us, Cartoons & anime): Unsupported stream address
 - Animal Planet (India) (576p) (AnimalPlanet.in, Science, nature & history): Unsupported stream address
 - Discovery Channel (India) (576p) (DiscoveryChannel.in, Science, nature & history): Unsupported stream address
 - Discovery Science (India) (576p) (DiscoveryScience.in, Science, nature & history): Unsupported stream address
@@ -72,7 +71,7 @@ Version 48 · generated 2026-12-29T07:21:34Z · 96 channels, 44 unavailable, 29 
 - Fox Sports 2 (1080p) (FoxSports2.us, Sports): Fails from India (TV check 2026-11-04: timeout)
 - Willow (720p) (Willow.us, Sports): HTTP 404
 - Willow Sports (1080p) (WillowSports.us, Sports): Fails from India (TV check 2026-11-04: HTTP 403)
-- MTV Classic CA (720p) (MTVClassic.us, Music): The read operation timed out
+- MTV Classic CA (720p) (MTVClassic.us, Music): Encrypted stream; not checked
 - MTV Live (1080p) (MTVLive.us, Music): Unsupported stream address
 
 ## Excluded

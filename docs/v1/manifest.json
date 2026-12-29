@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 48,
- "generated_at": "2026-12-29T07:21:34Z",
+ "version": 49,
+ "generated_at": "2026-12-29T20:07:10Z",
  "min_app_version": 19,
  "refresh_minutes": 360,
  "languages": [
@@ -1200,13 +1200,7 @@
   },
   {
    "id": "DisneyXD.us",
-   "name": "Disney XD (United States) (1080p)",
-   "language": "en",
-   "category": "en-cartoons"
-  },
-  {
-   "id": "NickelodeonGlobal.uk",
-   "name": "Nickelodeon Global (576p)",
+   "name": "Disney XD (United States) (720p)",
    "language": "en",
    "category": "en-cartoons"
   },
