@@ -1,6 +1,6 @@
 # Live TV manifest report
 
-Version 49 · generated 2026-12-29T20:07:10Z · 96 channels, 43 unavailable, 29 excluded
+Version 50 · generated 2027-01-01T07:11:31Z · 96 channels, 44 unavailable, 29 excluded
 
 ## Tamil
 
@@ -30,7 +30,7 @@ Version 49 · generated 2026-12-29T20:07:10Z · 96 channels, 43 unavailable, 29 
 
 ## Unavailable
 
-- Vijay Takkar APAC (1080p) (VijayTakkar.in@APAC, Music): Incomplete response (IncompleteRead)
+- Vijay Takkar APAC (1080p) (VijayTakkar.in@APAC, Music): Not an HLS playlist
 - Aathavan TV (720p) (AathavanTV.uk@SD, Entertainment & comedy): Not an HLS playlist
 - Asia TV (720p) (AsiaTV.lk@HD, Entertainment & comedy): DNS lookup failed
 - DD Tamil (576p) (DDTamil.in@SD, Entertainment & comedy): Requires additional request headers
@@ -49,6 +49,7 @@ Version 49 · generated 2026-12-29T20:07:10Z · 96 channels, 43 unavailable, 29 
 - Travelxp 4K HDR (2160p) [Geo-blocked] (Travelxp.in@4KHDR, Other): HTTP 403
 - Travelxp HD (1080p) [Geo-blocked] (Travelxp.in@HD, Other): HTTP 503
 - AXN Crime (AXNCrime.us, Movies): Requires additional request headers
+- HBO (United States) (720p) (HBO.us, Movies): Unsupported stream address
 - HBO Asia (720p) (HBOAsia.sg, Movies): Protocol redirect rejected
 - Movies Now HD (576p) (MoviesNow.in, Movies): Unsupported stream address
 - Warner TV Asia (720p) (WarnerTVAsia.us, Movies): Requires additional request headers

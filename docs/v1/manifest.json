@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 49,
- "generated_at": "2026-12-29T20:07:10Z",
+ "version": 50,
+ "generated_at": "2027-01-01T07:11:31Z",
  "min_app_version": 19,
  "refresh_minutes": 360,
  "languages": [
@@ -1153,6 +1153,12 @@
   {
    "id": "AXNCrime.us",
    "name": "AXN Crime",
+   "language": "en",
+   "category": "en-movies"
+  },
+  {
+   "id": "HBO.us",
+   "name": "HBO (United States) (720p)",
    "language": "en",
    "category": "en-movies"
   },
