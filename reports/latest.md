@@ -1,6 +1,6 @@
 # Live TV manifest report
 
-Version 51 · generated 2027-01-01T19:59:33Z · 96 channels, 43 unavailable, 29 excluded
+Version 52 · generated 2027-01-02T06:42:35Z · 96 channels, 44 unavailable, 29 excluded
 
 ## Tamil
 
@@ -66,12 +66,13 @@ Version 51 · generated 2027-01-01T19:59:33Z · 96 channels, 43 unavailable, 29 
 - National Geographic Wild (United States) (1080p) (NationalGeographicWild.us, Science, nature & history): Unsupported stream address
 - TLC (India) (576p) (TLC.in, Science, nature & history): Unsupported stream address
 - Discovery Turbo (India) (576p) (DiscoveryTurbo.in, Sports): Unsupported stream address
-- ESPN (United States) (1080p) (ESPN.us, Sports): Unsupported stream address
+- ESPN (1080p) (ESPN.us, Sports): Unsupported stream address
 - ESPN 2 (1080p) (ESPN2.us, Sports): Unsupported stream address
 - Fox Sports 1 (720p) (FoxSports1.us, Sports): Unsupported stream address
 - Fox Sports 2 (1080p) (FoxSports2.us, Sports): Fails from India (TV check 2026-11-04: timeout)
+- Sky Sports F1 (SkySportsF1.uk, Sports): Unsupported stream address
 - Willow Sports (1080p) (WillowSports.us, Sports): Fails from India (TV check 2026-11-04: HTTP 403)
-- MTV Classic CA (720p) (MTVClassic.us, Music): Encrypted stream; not checked
+- MTV Classic (480p) (MTVClassic.us, Music): Encrypted stream; not checked
 - MTV Live (1080p) (MTVLive.us, Music): Unsupported stream address
 
 ## Excluded

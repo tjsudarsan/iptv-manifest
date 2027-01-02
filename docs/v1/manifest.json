@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 51,
- "generated_at": "2027-01-01T19:59:33Z",
+ "version": 52,
+ "generated_at": "2027-01-02T06:42:35Z",
  "min_app_version": 19,
  "refresh_minutes": 360,
  "languages": [
@@ -1260,7 +1260,7 @@
   },
   {
    "id": "ESPN.us",
-   "name": "ESPN (United States) (1080p)",
+   "name": "ESPN (1080p)",
    "language": "en",
    "category": "en-sports"
   },
@@ -1283,6 +1283,12 @@
    "category": "en-sports"
   },
   {
+   "id": "SkySportsF1.uk",
+   "name": "Sky Sports F1",
+   "language": "en",
+   "category": "en-sports"
+  },
+  {
    "id": "WillowSports.us",
    "name": "Willow Sports (1080p)",
    "language": "en",
@@ -1290,7 +1296,7 @@
   },
   {
    "id": "MTVClassic.us",
-   "name": "MTV Classic CA (720p)",
+   "name": "MTV Classic (480p)",
    "language": "en",
    "category": "en-music"
   },
